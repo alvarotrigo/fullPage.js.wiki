@@ -7,14 +7,7 @@ If you add yours, please: link to the source question & answer, link example(s),
 
 You can use the option autoScrolling:false for it. Then add anything you want under the plugin wrapper:
 
-[Live demo](http://jsfiddle.net/97tbk/157/) & [Slides demo](http://jsfiddle.net/97tbk/158/)
-```html
-<div id="fullpage">
-    <div class="section">One</div>
-</div>
-<br>fullPage.js is cool!
-<div class="box">more text</div>
-```
+[Slides demo](http://alvarotrigo.com/fullPage/examples/oneSection.html) & [front page demo](http://jsfiddle.net/97tbk/157/)
 
 ### [Navigate between sections by clicking anchors only](https://github.com/alvarotrigo/fullPage.js/issues/571#issue-37936354)
 
