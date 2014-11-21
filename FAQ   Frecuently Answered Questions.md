@@ -3,7 +3,7 @@
 * [Is it possible to hide the address bar in mobile phones on landscape](#is-it-possible-to-hide-the-address-bar-in-mobile-phones-on-landscape)
 * [Lazyload doesn't work](#lazyload-doesnt-work)
 * [My other plugins don't work when using fullPage.js](#my-other-plugins-dont-work-when-using-fullpagejs)
-* [My javascript/jQuery events don't work anymroe when using fullPage.js](#how-can-i-set-fullscreen-videos--backgrounds)
+* [My javascript/jQuery events don't work anymroe when using fullPage.js](#my-javascriptjquery-events-dont-work-anymroe-when-using-fullpagejs)
 * [How can I set fullscreen videos / backgrounds](#how-can-i-set-fullscreen-videos--backgrounds)
 * [Fullpage.js jumps one section](#fullpagejs-jumps-one-section)
 
@@ -33,7 +33,7 @@ If you use the `afterRender` callback to initialize your plugins, then those ele
 **Short answer:** if you are using options such as `verticalCentered:true` or `overflowScroll:true` in fullPage.js initialization, then you will to treat your selectors as dynamic elements. (by using things such as [`on`](http://api.jquery.com/on/) from jQuery).
 Another option is to add your code in the [`afterRender`](https://github.com/alvarotrigo/fullPage.js#afterrender) callback of fullpage.js
 
-**Explanation:** Same as in this case.
+**Explanation:** Same as [in this case.](my-other-plugins-dont-work-when-using-fullpagejs)
 
 # How can I set fullscreen videos / backgrounds
 **Short answer:** this has nothing to do with fullPage.js but with CSS knowledge. You should try to find your answers in Google or places such as stackoverflow.com.
