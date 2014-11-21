@@ -1,0 +1,47 @@
+# Index
+* Parallax doesn't work with fullpage.js
+* Is it possible to hide the address bar in mobile phones on landscape
+* Lazyload doesn't work
+* My other plugins don't work when using fullPage.js
+* My javascript/jQuery events don't work anymroe when using fullPage.js
+* How can I set fullscreen videos / backgrounds
+* Fullpage.js jumps one section 
+
+
+# Parallax doesn't work with fullpage.js
+**Short answer:** use the `scrollBar:true` option for fullPage.js.
+
+**Explanation:** Parallax, as well as many other plugins which depends on the scrolling of the site, listens the [`scrollTop`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollTop) property of javascript. fullPage.js doesn't actually scroll the site but it changes the `top` or `translate3d` property of the site. Only when using the fullPage.js option `scrollBar:true` it will actually scroll the site in a way it is accessible for the `scrollTop` property.
+
+# Is it possible to hide the address bar in mobile phones on landscape
+**Short answer:** on Apple iOS you can do that by avoid using the `anchors` option of fullPage.js.
+
+**Explanation:** each browser acts in a different way on this matter and it is not possible right now to control the behavior of the address bar by using javascript. You can try to take a look at different `meta` tags.
+
+# Lazyload doesn't work
+**Short answer:** use the `scrollBar:true` option for fullPage.js. Otherwise, you can make use of the callbacks provided by fullPage.js such as `onLeave`, `onSlideLeave`, `afterLoad`, `afterSlideLoad` and `afterRender` to load images. One of those techniques is explained [in this comment](https://github.com/alvarotrigo/fullPage.js/issues/46#issuecomment-26509996). 
+
+**Explanation:** Lazyload techniques , as well as many other plugins which depends on the scrolling of the site, listens the [`scrollTop`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollTop) property of javascript. fullPage.js doesn't actually scroll the site but it changes the `top` or `translate3d` property of the site. Only when using the fullPage.js option `scrollBar:true` it will actually scroll the site in a way it is accessible for the `scrollTop` property.
+
+# My other plugins don't work when using fullPage.js
+**Short answer:** initialize them in the [`afterRender`](https://github.com/alvarotrigo/fullPage.js#afterrender) callback of fullPage.js.
+
+**Explanation:** if you are using options such as `verticalCentered:true` or `overflowScroll:true` of fullPage.js, your content will be wrapped inside other elements changing its position in the DOM structure of the site. This way, your content would be consider as "dynamically added content" and most plugins needs the content to be originally on the site to perform their tasks.
+If you use the `afterRender` callback to initialize your plugins, then those elements are not going to suffer from any modification in the DOM structure anymore and will be consider to be originally in its place for the plugins you want to use from now on.
+
+* My javascript/jQuery events don't work anymroe when using fullPage.js
+**Short answer:** if you are using options such as `verticalCentered:true` or `overflowScroll:true` in fullPage.js initialization, then you will to treat your selectors as dynamic elements. (by using things such as [`on`](http://api.jquery.com/on/) from jQuery).
+Another option is to add your code in the [`afterRender`](https://github.com/alvarotrigo/fullPage.js#afterrender) callback of fullpage.js
+
+**Explanation:** Same as in this case.
+
+# How can I set fullscreen videos / backgrounds
+**Short answer:** this has nothing to do with fullPage.js but with CSS knowledge. You should try to find your answers in Google or places such as stackoverflow.com.
+
+**Explanation:** fullpage.js provides [some examples](https://github.com/alvarotrigo/fullPage.js/tree/master/examples) with full backgrounds and full video backgrounds but it has nothing to do with the use of fullPage.js. It is all about CSS.
+
+# Fullpage.js jumps one section 
+**Short answer:** as detailed in the documentation: 
+> Be careful! data-anchor tags can not have the same value as any ID element on the site (or NAME element for IE).
+
+**Explanation:** there's no way to avoid the browser's behavior towards the use of anchors in the URL (#) when an element with the `id` or `name` attribute exists in the DOM with the exact same value.
