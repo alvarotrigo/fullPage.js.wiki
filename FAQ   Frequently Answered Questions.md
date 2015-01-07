@@ -14,7 +14,7 @@
 
 **Explanation:** Parallax, as well as many other plugins which depends on the scrolling of the site, listens the [`scrollTop`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollTop) property of javascript. fullPage.js doesn't actually scroll the site but it changes the `top` or `translate3d` property of the site. Only when using the fullPage.js option `scrollBar:true` or `autoScrolling:false` it will actually scroll the site in a way it is accessible for the `scrollTop` property.
 
-# jquer-scrollTop-does-not-work
+# jQuery scrollTop function doesn't work
 Same answer as [Parallax doesn't work with fullpage.js](#parallax-doesnt-work-with-fullpagejs)
 
 # Is it possible to hide the address bar in mobile phones on landscape
