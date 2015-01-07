@@ -1,5 +1,6 @@
 # Index
 * [Parallax doesn't work with fullpage.js](#parallax-doesnt-work-with-fullpagejs)
+* [jQuery scrollTop function doesn't work](#jquer-scrollTop-function-doesnt-work)
 * [Is it possible to hide the address bar in mobile phones on landscape](#is-it-possible-to-hide-the-address-bar-in-mobile-phones-on-landscape)
 * [Lazyload doesn't work](#lazyload-doesnt-work)
 * [My other plugins don't work when using fullPage.js](#my-other-plugins-dont-work-when-using-fullpagejs)
@@ -12,6 +13,9 @@
 **Short answer:** use the `scrollBar:true` option for fullPage.js or `autoScrolling:false` if you don't want to use the auto-scrolling feature.
 
 **Explanation:** Parallax, as well as many other plugins which depends on the scrolling of the site, listens the [`scrollTop`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollTop) property of javascript. fullPage.js doesn't actually scroll the site but it changes the `top` or `translate3d` property of the site. Only when using the fullPage.js option `scrollBar:true` or `autoScrolling:false` it will actually scroll the site in a way it is accessible for the `scrollTop` property.
+
+# jquer-scrollTop-does-not-work
+Same answer as [Parallax doesn't work with fullpage.js](#parallax-doesnt-work-with-fullpagejs)
 
 # Is it possible to hide the address bar in mobile phones on landscape
 **Short answer:** on Apple iOS you can do that by avoid using the `anchors` option of fullPage.js.
