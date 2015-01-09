@@ -31,14 +31,14 @@ Same answer as [Parallax doesn't work with fullpage.js](#parallax-doesnt-work-wi
 **Short answer:** initialize them in the [`afterRender`](https://github.com/alvarotrigo/fullPage.js#afterrender) callback of fullPage.js.
 
 **Explanation:** if you are using options such as `verticalCentered:true` or `overflowScroll:true` of fullPage.js, your content will be wrapped inside other elements changing its position in the DOM structure of the site. This way, your content would be consider as "dynamically added content" and most plugins need the content to be originally on the site to perform their tasks.
-If you use the `afterRender` callback to initialize your plugins, then those elements are not going to suffer from any modification in the DOM structure anymore and will be consider to be originally in its place for the plugins you want to use from now on.
+Using the `afterRender` callback to initialize your plugins, fullPage.js makes sure to initialize them only when fullPage.js has stopped changing the DOM structure of the site. 
 
 # My javascript/jQuery events don't work anymore when using fullPage.js
 **Short answer:** if you are using options such as `verticalCentered:true` or `overflowScroll:true` in fullPage.js initialization, then you will to treat your selectors as dynamic elements. (by using things such as [`on`](http://api.jquery.com/on/) from jQuery).
 Another option is to add your code in the [`afterRender`](https://github.com/alvarotrigo/fullPage.js#afterrender) callback of fullpage.js
 
 **Explanation:** if you are using options such as `verticalCentered:true` or `overflowScroll:true` of fullPage.js, your content will be wrapped inside other elements changing its position in the DOM structure of the site. This way, your content would be consider as "dynamically added content" and most plugins need the content to be originally on the site to perform their tasks.
-If you use the `afterRender` callback to initialize your plugins, then those elements are not going to suffer from any modification in the DOM structure anymore and will be consider to be originally in its place for the plugins you want to use from now on.
+Using the `afterRender` callback to initialize your plugins, fullPage.js makes sure to initialize them only when fullPage.js has stopped changing the DOM structure of the site. 
 
 # How can I set fullscreen videos / backgrounds
 **Short answer:** this has nothing to do with fullPage.js but with CSS knowledge. You should try to find your answers in Google or places such as stackoverflow.com.
