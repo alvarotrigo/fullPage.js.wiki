@@ -20,6 +20,7 @@ Same answer as [Parallax doesn't work with fullpage.js](#parallax-doesnt-work-wi
 
 # jQuery scroll event doesn't work
 Same answer as [Parallax doesn't work with fullpage.js](#parallax-doesnt-work-with-fullpagejs)
+Also, think about using the callbacks provided by fullpage.js such as `afterLoad`, `onLeave`, `afterSlideLeave` or `onSlideLeave` detailed [in the docs](https://github.com/alvarotrigo/fullPage.js#callbacks).
 
 # Is it possible to hide the address bar in mobile phones on landscape
 **Short answer:** on Apple iOS you can do that by avoid using the `anchors` option of fullPage.js.
