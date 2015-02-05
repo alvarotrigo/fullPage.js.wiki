@@ -1,7 +1,7 @@
 # Index
 * [Parallax doesn't work with fullpage.js](#parallax-doesnt-work-with-fullpagejs)
 * [jQuery scrollTop function doesn't work](#jquery-scrolltop-function-doesnt-work)
-* [jQuery scroll event doesn't work]()
+* [jQuery scroll event doesn't work](#jquery-scroll-event-doesnt-work)
 * [Is it possible to hide the address bar in mobile phones on landscape](#is-it-possible-to-hide-the-address-bar-in-mobile-phones-on-landscape)
 * [Lazyload doesn't work](#lazyload-doesnt-work)
 * [My other plugins don't work when using fullPage.js](#my-other-plugins-dont-work-when-using-fullpagejs)
