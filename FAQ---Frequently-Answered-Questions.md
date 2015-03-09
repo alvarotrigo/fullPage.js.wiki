@@ -8,6 +8,7 @@
 * [My javascript/jQuery events don't work anymore when using fullPage.js](#my-javascriptjquery-events-dont-work-anymore-when-using-fullpagejs)
 * [How can I set fullscreen videos / backgrounds](#how-can-i-set-fullscreen-videos--backgrounds)
 * [Fullpage.js jumps one section](#fullpagejs-jumps-one-section)
+* [Is it possible to scroll automatically through sections / slides?]
 
 
 # Parallax doesn't work with fullpage.js.
@@ -56,3 +57,6 @@ Using the `afterRender` callback to initialize your plugins, fullPage.js makes s
 > Be careful! data-anchor tags can not have the same value as any ID element on the site (or NAME element for IE).
 
 **Explanation:** there's no way to avoid the browser's behavior towards the use of anchors in the URL (#) when an element with the `id` or `name` attribute exists in the DOM with the exact same value.
+
+# Is it possible to scroll automatically through sections / slides?
+**Short answer:** Yep. Check this [video tutorial](https://www.youtube.com/watch?v=MhZP1AzrVrs) for the automatic vertical scroll or [this topic](https://github.com/alvarotrigo/fullPage.js/issues/532) for the horizontal one.
