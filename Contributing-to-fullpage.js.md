@@ -1,4 +1,3 @@
-#Contributing to fullpage.js
 Your contributions to the project are very welcome. If you would like to fix a bug or propose a new feature, you can submit a Pull Request.
 
 Please make sure you follow these points:
