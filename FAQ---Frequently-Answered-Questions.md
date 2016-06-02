@@ -65,7 +65,7 @@ Using the `afterRender` callback to initialize your plugins, fullPage.js makes s
 
 # Element gets briefly hidden behind video while scrolling
 **Short answer:** it is a browser's bug. To fix it apply a `transform3d` property to the element suffering the issue:
-```
+```css
 .text {
   -webkit-transform: translate3d(0,0,0);
   -ms-transform: translate3d(0,0,0);
