@@ -9,7 +9,7 @@
 * [How can I set fullscreen videos / backgrounds](#how-can-i-set-fullscreen-videos--backgrounds)
 * [Fullpage.js jumps one section](#fullpagejs-jumps-one-section)
 * [Is it possible to scroll automatically through sections / slides?](#is-it-possible-to-scroll-automatically-through-sections--slides)
-* [Element gets briefly hidden behind video while scrolling]
+* [Element gets briefly hidden behind video while scrolling](#element-gets-briefly-hidden-behind-video-while-scrolling)
 
 
 # Parallax doesn't work with fullpage.js.
