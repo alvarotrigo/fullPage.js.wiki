@@ -1,4 +1,4 @@
-1 Access the URL sent to your email address when purchasing the extension.
+1 - Access the URL sent to your email address when purchasing the extension.
 
 2 Fill the required data to obtain the activation key
 
