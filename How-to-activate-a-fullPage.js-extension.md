@@ -1,4 +1,4 @@
-1. Access the URL sent that was sent to your email address when purchasing the extension.
+1. Access the URL that was sent to your email address when purchasing the extension.
 1. Fill the required data to obtain the activation key
 1. Then add the activation key for the specific extension by adding an option in the fullpage.js initialization with the form `nameOfExtension: key`:
 
