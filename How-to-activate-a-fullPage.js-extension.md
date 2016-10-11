@@ -11,7 +11,7 @@ $('#fullpage').fullPage({
 });
 ```
 
-Same for the rest of extensions you are using. 
+Same for the rest of extensions if you are using them. 
 These are are all the extension key options at the moment:
 
 - `responsiveSlidesKey`
