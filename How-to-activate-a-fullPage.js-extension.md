@@ -19,3 +19,5 @@ These are are all the extension key options at the moment:
 - `interlockedSlidesKey`
 - `scrollHorizontallyKey`
 - `resetSlidersKey`
+
+Remember the use of extensions requires the use of `jquery.fullpage.extensions.min.js`  instead of the usual fullPage.js file (`jquery.fullpage.js`) as explained in the [use of extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions).
