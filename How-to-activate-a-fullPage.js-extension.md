@@ -7,7 +7,7 @@ For example:
 ```javascript
 $('#fullpage').fullPage({
     faddingEffect: true,
-    fadingEffectKey: 'xxxx',
+    fadingEffectKey: 'ACTIVATION KEY SHOULD BE HERE',
 });
 ```
 
