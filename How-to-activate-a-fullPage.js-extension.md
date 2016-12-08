@@ -1,5 +1,6 @@
 1. Access the URL that was sent to your email address when purchasing the extension.
-1. Fill the required data to obtain the activation key
+1. You will be asked to introduce the license key that was given to you when purchasing the item. 
+1. Additionally a domain name might be required in order to obtain the activation key for your product.
 1. Then add the activation key for the specific extension by adding an option in the fullpage.js initialization with the form `nameOfExtension: key`:
 
 For example: 
@@ -22,4 +23,8 @@ These are are all the extension key options at the moment:
 - `resetSlidersKey`
 - `offsetSectionsKey`
 
-Remember the use of extensions requires the use of `jquery.fullpage.extensions.min.js`  instead of the usual fullPage.js file (`jquery.fullpage.js`) as explained in the [use of extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions).
+Remember the use of extensions requires the use of [`jquery.fullpage.extensions.min.js`](https://github.com/alvarotrigo/fullPage.js/blob/master/dist/jquery.fullpage.extensions.min.js)  instead of the usual fullPage.js file (`jquery.fullpage.js`) as explained in the [use of extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions).
+
+### What to do for development environments / websites?
+No activation key will be required for localhost environments. 
+If you need to use it in another external development environment, you can get the activation key for that domain and [ask me](http://alvarotrigo.com/#contact) later for another one once you move it to production.
