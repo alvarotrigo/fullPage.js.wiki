@@ -22,7 +22,6 @@ These are are all the extension key options at the moment:
 - `scrollHorizontallyKey`
 - `resetSlidersKey`
 - `offsetSectionsKey`
-– `dragAndMoveKey`
 
 Remember the use of extensions requires the use of [`jquery.fullpage.extensions.min.js`](https://github.com/alvarotrigo/fullPage.js/blob/master/dist/jquery.fullpage.extensions.min.js)  instead of the usual fullPage.js file (`jquery.fullpage.js`) as explained in the [use of extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions).
 
