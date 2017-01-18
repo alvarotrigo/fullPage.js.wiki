@@ -3,6 +3,9 @@
 - [Create css3 animations between sections](https://www.youtube.com/watch?v=qiCVPpI9l3M)
 - [Create automatic scrolling](https://www.youtube.com/watch?v=MhZP1AzrVrs)
 
+### Tutorials (article)
+- [Introduction](https://www.binpress.com/tutorial/creating-a-full-page-scrolling-website-with-fullpagejs/136)
+
 ### External tutorials
 * [Part 1 - Introduction](https://youtu.be/tTh-pz1Pii0)
 * [Part 2 - Create a Horizontal Slide ](https://youtu.be/QTNgepJwKHo)
