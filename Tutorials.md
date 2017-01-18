@@ -1,4 +1,9 @@
 ### Tutorials (Video)
+* [Introduction](https://www.youtube.com/watch?v=F6602KMtq1Y)
+- [Create css3 animations between sections](https://www.youtube.com/watch?v=qiCVPpI9l3M)
+- [Create automatic scrolling](https://www.youtube.com/watch?v=MhZP1AzrVrs)
+
+### External tutorials
 * [Part 1 - Introduction](https://youtu.be/tTh-pz1Pii0)
 * [Part 2 - Create a Horizontal Slide ](https://youtu.be/QTNgepJwKHo)
 * [Part 3 - Fixed Navbar](https://youtu.be/O2fgwnA4dY8)
