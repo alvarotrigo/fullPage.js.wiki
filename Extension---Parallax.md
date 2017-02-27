@@ -66,9 +66,9 @@ Description of the configurable options available within the option `parallaxOpt
 
 | parallaxOptions  | Description |
 | ------------- | ------------- |
-| **type**  | (default `reveal`) It can be set to `cover` or `reveal`. It allows us to choose if we want the currect section to be above or below the destination one. So if we choose `cover`, the next section or slide will appear covering a portion of the current one. Choosing `reveal` will just invert the effect and covers a bit of the destination one while revealing it.  |
-| **percentage**  | (default 62) provides us a way to define the percentage of the parallax effect in relation to the viewport. Having a smaller value will have a smaller parallax effect, and having 100, which is the maximum will show completely static backgrounds.   |
-| **property** | Allows us to define if we want to apply the parallax effect to the `fp-bg` element or if we just want to apply it to the section's or slides's background property.  I would recommend to use the default value for this option. 
+| **type**  | (default `reveal`) Possible values are `cover` and `reveal`. Provides a way to choose if the current section/slide will be above or below the destination one. When using`cover`, the next section or slide will appear covering a portion of the current one. Using `reveal` will just invert the effect and covers a bit of the destination one while revealing it.  |
+| **percentage**  | (default 62 ) provide a way to define the percentage of the parallax effect in relation to the viewport. Having a smaller value will have a smaller parallax effect, and having 100, which is the maximum, will show completely static backgrounds.   |
+| **property** | Defines if we want to apply the parallax effect to the `fp-bg` element or directly to the section's or slides's background property.  It is recommend to use the default value for this option. 
 |
 
 Note that using the `fp-bg` element provides a much better performance as it makes use of translate3d hardware acceleration. The option is there for those who, for any particular reason, do not want to add the extra `fp-bg` element in each section or slide or just can not modify the HTML markup. 
