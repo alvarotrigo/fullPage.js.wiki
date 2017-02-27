@@ -16,18 +16,20 @@ This would be the element to which you'll have to apply the background instead o
 
 For example:
 ```html
-<div class="section" id="section1">
-    <div class="fp-bg"></div>
-    Slide 1.1
-</div>
-<div class="section" id="section2">
-    <div class="slide" id="slide2-1">
+<div id="fullpage">
+    <div class="section" id="section1">
         <div class="fp-bg"></div>
-        Slide 2.1
+        Slide 1.1
     </div>
-    <div class="slide" id="slide2-2">
-        <div class="fp-bg"></div>
-        Slide 2.2
+    <div class="section" id="section2">
+        <div class="slide" id="slide2-1">
+            <div class="fp-bg"></div>
+            Slide 2.1
+        </div>
+        <div class="slide" id="slide2-2">
+            <div class="fp-bg"></div>
+            Slide 2.2
+        </div>
     </div>
 </div>
 ```
