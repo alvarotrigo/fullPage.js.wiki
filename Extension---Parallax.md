@@ -94,7 +94,7 @@ Enables the parallax effect. Useful if you need to enable it dynamically at a ce
 ```javascript
 $.fn.fullpage.parallax.init();
 ```
-
+---
 ### destroy()
 Turns off the parallax effect.
 ```javascript
