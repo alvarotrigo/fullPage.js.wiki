@@ -5,6 +5,7 @@ Read [Use of Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensio
 - [Applying the background](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#applying-the-background)
 - [Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#options)
   - [Parallax Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#parallax-effect-options)
+- [Methods(https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#methods)
 
 ## Required HTML structure
 In order to use the parallax effect within sections and slides a new element will have to be added with the class `fp-bg`. It should be an empty `div` placed as the first child of the section or slide. Like the following:
@@ -74,4 +75,28 @@ Description of the configurable options available within the option `parallaxOpt
 
 Note that using the `fp-bg` element provides a much better performance as it makes use of translate3d hardware acceleration. The option is there for those who, for any particular reason, do not want to add the extra `fp-bg` element in each section or slide or just can not modify the HTML markup. 
 
+## Methods
+You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/parallax.html)
 
+### setOption(optionName, value)
+Sets a value for a given option. `optionName` can be any of of the options available in `parallaxOptions`. (`type`, `percentage` or `property`).
+```javascript
+//changing the value for the property `type`
+$.fn.fullpage.parallax.setOption('type', 'cover');
+
+//changing the value for the property `percentage`
+$.fn.fullpage.parallax.setOption('percentage', '30');
+```
+---
+
+### init()
+Enables the parallax effect. Useful if you need to enable it dynamically at a certain point.
+```javascript
+$.fn.fullpage.parallax.init();
+```
+
+### destroy()
+Turns off the parallax effect.
+```javascript
+$.fn.fullpage.parallax.destroy();
+```
