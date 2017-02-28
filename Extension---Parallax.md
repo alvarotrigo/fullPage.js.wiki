@@ -1,4 +1,3 @@
-# Parallax Extension
 Read [Use of Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions) before using the parallax option. 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/parallax.html)
 - [Required HTML structure](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#required-html-structure)
