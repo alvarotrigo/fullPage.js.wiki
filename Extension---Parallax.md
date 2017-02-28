@@ -49,7 +49,7 @@ You can use CSS or inline stylying.
 For example:
 ```css
 #section1 .fp-bg{
-    background-image: url('imgs/parallax/bg3.jpg');
+    background-image: url('imgs/alvaro-genious.jpg');
     background-size: cover;
     background-position: center 80%;
 }
