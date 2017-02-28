@@ -1,6 +1,6 @@
 # Parallax Extension
 Read [Use of Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions) before using the parallax option. 
-
+- [Live demo](http://alvarotrigo.com/fullPage/extensions/parallax.html)
 - [Required HTML structure](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#required-html-structure)
 - [Applying the background](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#applying-the-background)
 - [Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#options)
@@ -64,6 +64,8 @@ For example:
 <br>
 
 ### Parallax Effect Options
+You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/parallax.html)
+
 Description of the configurable options available within the option `parallaxOptions`:
 
 | parallaxOptions  | Description |
