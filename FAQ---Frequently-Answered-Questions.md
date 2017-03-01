@@ -13,7 +13,7 @@
 
 
 # Parallax doesn't work with fullpage.js.
-**Short answer:** use the `scrollBar:true` option for fullPage.js or `autoScrolling:false` if you don't want to use the auto-scrolling feature.
+**Short answer:** use the `scrollBar:true` option for fullPage.js or `autoScrolling:false` if you don't want to use the auto-scrolling feature. Or... use `parallax:true` with the [Parallax extension](http://alvarotrigo.com/fullPage/extensions/parallax.html).
 
 **Explanation:** Parallax, as well as many other plugins which depends on the scrolling of the site, listens the [`scrollTop`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollTop) property of javascript and the `scroll` event. fullPage.js doesn't actually scroll the site but it changes the `top` or `translate3d` property of the site. Only when using the fullPage.js option `scrollBar:true` or `autoScrolling:false` it will actually scroll the site in a way it is accessible for the `scrollTop` property.
 
