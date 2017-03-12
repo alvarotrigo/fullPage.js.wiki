@@ -1,3 +1,4 @@
+![](https://cloud.githubusercontent.com/assets/1706326/23580315/f28edab4-00f6-11e7-90f9-81ffafd77b0e.gif)
 Read [Use of Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions) before using the parallax option. 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/parallax.html)
 - [Required HTML structure](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#required-html-structure)
