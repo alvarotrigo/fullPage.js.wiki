@@ -15,7 +15,7 @@ In order to use the parallax effect within sections and slides a new element wil
 <div class="fp-bg"></div>
 ```
 
-This would be the element to which you'll have to apply the background instead of to the section or slides it belongs to.
+用于背景This would be the element to which you'll have to apply the background instead of to the section or slides it belongs to.
 
 For example:
 ```html
