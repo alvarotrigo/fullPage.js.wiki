@@ -8,14 +8,14 @@ Read [Use of Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensio
   - [Parallax Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#parallax-effect-options)
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#methods)
 
-## 需要HTML结构
+## HTML
 In order to use the parallax effect within sections and slides a new element will have to be added with the class `fp-bg`. It should be an empty `div` placed as the first child of the section or slide. Like the following:
 
 ```html
 <div class="fp-bg"></div>
 ```
 
-用于背景This would be the element to which you'll have to apply the background instead of to the section or slides it belongs to.
+This would be the element to which you'll have to apply the background instead of to the section or slides it belongs to.
 
 For example:
 ```html
