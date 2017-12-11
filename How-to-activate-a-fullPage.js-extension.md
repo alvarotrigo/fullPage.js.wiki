@@ -1,7 +1,7 @@
 1. Access [the URL](https://alvarotrigo.com/fullPage/extensions/activationKey.html) that was sent to your email address when purchasing the extension. (https://alvarotrigo.com/fullPage/extensions/activationKey.html)
-1. Introduce the license key that was given to you when purchasing the item. Also in available in your purchase confirmation email.
-1. Additionally a domain name might be required in order to obtain the activation key for your product.
-1. Then add the activation key for the specific extension by adding an option in the fullpage.js initialization with the form `nameOfExtension + "Key": key`:
+1. Introduce the **license key** that was given to you when purchasing the item. Also in available in your purchase confirmation email.
+1. A domain name might be required in order to obtain the **activation key** for your product.
+1. Then add the **activation key** (not the license key) for the specific extension by adding an option in the fullpage.js initialization with the form `nameOfExtension + "Key": key`:
 
 For example: 
 
