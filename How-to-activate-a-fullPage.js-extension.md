@@ -30,3 +30,11 @@ Remember the use of extensions requires the use of [`jquery.fullpage.extensions.
 ### What to do for development environments / websites?
 No activation key will be required for localhost environments. 
 If you need to use it in another external development environment, you can get the activation key for that domain and [ask me](http://alvarotrigo.com/#contact) later for another one once you move it to production.
+
+### License key vs activation key
+Both are different keys. 
+- You get the **license key** when purchasing any extension. 
+- You generate the **activation key** by introducing the **license key**, your product, and your domain.
+
+The license key is composed by 4 groups of 8 characters each (`XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX`) and the activation key has a variable length and it is not composed by separated groups (`XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`)
+It is important not to confuse each other. 
