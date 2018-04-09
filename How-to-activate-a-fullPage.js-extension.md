@@ -34,7 +34,7 @@ If you need to use it in another external development environment, you can get t
 ### License key vs activation key
 Both are different keys. 
 - You get the **license key** when purchasing any extension. 
-- You get the **activation key** when activating your extension for a particular domain (unless using the Unlimited License). In order to generate it you need the **license key**.
+- You get the **activation key** when activating your extension for a particular domain (unless using the Business License). In order to generate it you need the **license key**.
 
 The license key is composed by 4 groups of 8 characters each (`XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX`) and the activation key has a variable length and it is not composed by separated groups (`XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`)
 It is important not to confuse each other. 
