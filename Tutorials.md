@@ -1,5 +1,5 @@
 ### Tutorials (Video)
-* [Introduction](https://www.youtube.com/watch?v=F6602KMtq1Y)
+- [Introduction](https://www.youtube.com/watch?v=F6602KMtq1Y)
 - [Create css3 animations between sections](https://www.youtube.com/watch?v=qiCVPpI9l3M)
 - [Create automatic scrolling](https://www.youtube.com/watch?v=MhZP1AzrVrs)
 
