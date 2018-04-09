@@ -16,6 +16,6 @@
 ***
 ### Demo and Examples
 * [Official Demo](http://alvarotrigo.com/fullPage/) 
-* [Apple site Demo] (http://alvarotrigo.com/fullPage/examples/apple.html)
-* [Methods and Functions] (http://alvarotrigo.com/fullPage/examples/methods.html#secondPage)
-* [Callback function] (http://alvarotrigo.com/fullPage/examples/callbacks.html)
+* [Apple site Demo](http://alvarotrigo.com/fullPage/examples/apple.html)
+* [Methods and Functions](http://alvarotrigo.com/fullPage/examples/methods.html#secondPage)
+* [Callback function](http://alvarotrigo.com/fullPage/examples/callbacks.html)
