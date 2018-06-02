@@ -1,6 +1,6 @@
 This gives the ability to compile the SCSS file to CSS as well compress and generate source-maps for the CSS and JS files.
 
-##Installing dependencies
+## Installing dependencies
 You must have `node` amd `npm` installed in order to run the compile and compress tasks.
 
 Terminal:
@@ -12,7 +12,7 @@ npm install gulp -g
 npm install
 ```
 
-##Task commands
+## Task commands
 
 Terminal:
 ```
