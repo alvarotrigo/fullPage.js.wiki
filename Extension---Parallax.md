@@ -85,21 +85,21 @@ You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/ex
 Sets a value for a given option. `optionName` can be any of of the options available in `parallaxOptions`. (`type`, `percentage` or `property`).
 ```javascript
 //changing the value for the property `type`
-$.fn.fullpage.parallax.setOption('type', 'cover');
+fullpage_api.parallax.setOption('type', 'cover');
 
 //changing the value for the property `percentage`
-$.fn.fullpage.parallax.setOption('percentage', '30');
+fullpage_api.parallax.setOption('percentage', '30');
 ```
 ---
 
 ### init()
 Enables the parallax effect. Useful if you need to enable it dynamically at a certain point.
 ```javascript
-$.fn.fullpage.parallax.init();
+fullpage_api.parallax.init();
 ```
 ---
 ### destroy()
 Turns off the parallax effect.
 ```javascript
-$.fn.fullpage.parallax.destroy();
+fullpage_api.parallax.destroy();
 ```
