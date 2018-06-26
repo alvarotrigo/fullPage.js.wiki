@@ -6,7 +6,7 @@
 For example: 
 
 ```javascript
-$('#fullpage').fullPage({
+new fullPage('#fullpage', {
     fadingEffect: true,
     fadingEffectKey: 'ACTIVATION KEY SHOULD BE HERE',
 });
