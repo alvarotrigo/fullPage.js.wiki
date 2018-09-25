@@ -23,7 +23,7 @@ var fullPageInstance = new fullpage('#myFullpage', {
 
 ## Browserify 
 
-```javacript
+```javascript
 // Optional. When using fullPage extensions
 //require('./fullpage.scrollHorizontally.min');
 
