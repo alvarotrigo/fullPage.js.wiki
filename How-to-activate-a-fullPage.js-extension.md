@@ -25,7 +25,7 @@ These are are all the extension key options at the moment:
 * `dragAndMoveKey`
 * `parallaxKey`
 
-Remember the use of extensions requires the use of [`jquery.fullpage.extensions.min.js`](https://github.com/alvarotrigo/fullPage.js/blob/master/dist/jquery.fullpage.extensions.min.js)  instead of the usual fullPage.js file (`jquery.fullpage.js`) as explained in the [use of extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions).
+Remember the use of extensions requires the use of [`jquery.fullpage.extensions.min.js`](https://github.com/alvarotrigo/fullPage.js/blob/master/dist/fullpage.extensions.min.js)  instead of the usual fullPage.js file (`jquery.fullpage.js`) as explained in the [use of extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions).
 
 ### What to do for development environments / websites?
 No activation key will be required for localhost environments. 
