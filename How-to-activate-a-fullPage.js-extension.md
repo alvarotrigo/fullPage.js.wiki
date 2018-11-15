@@ -28,8 +28,7 @@ These are are all the extension key options at the moment:
 Remember the use of extensions requires the use of [`fullpage.extensions.min.js`](https://github.com/alvarotrigo/fullPage.js/blob/master/dist/fullpage.extensions.min.js)  instead of the usual fullPage.js file (`fullpage.js`) as explained in the [use of extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions).
 
 ### What to do for development environments / websites?
-No activation key will be required for localhost environments. 
-If you need to use it in another external development environment, you can get the activation key for that domain and [ask me](http://alvarotrigo.com/#contact) later for another one once you move it to production.
+No activation key is necessary for localhost and 127.0.0.1. Any other staging domains will require a license (Professional or Business) that allows to generate a new key for those.
 
 ### License key vs activation key
 Both are different keys. 
