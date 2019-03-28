@@ -1,1 +1,0 @@
-https://www.alvarotrigo.com/fullPage/
