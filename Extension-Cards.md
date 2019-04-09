@@ -16,7 +16,7 @@ There's no change required on the default fullpage.js structure in order to use 
 - **Fading backgrounds:** The wrapper with the class `fp-bg` will be the one with the background elements or the background image. 
 This would be the element to which you'll have to apply the background instead of to the section or slides it belongs to. By default the `fp-bg` element will be a fullscreen element defined by internal CSS styles.
 
-- **Fading content:** The wrapper or elementst using the class `fp-content` will be the ones considered as content. There are not CSS styles associated with this element.
+- **Fading content:** The wrapper or elements using the class `fp-content` will be the ones considered as content. There are not CSS styles associated with this element.
 
 Here's an example of how the HTML structure looks when using both `fp-bg` and `fp-content`.
 
@@ -75,8 +75,8 @@ Description of the configurable options available within the option `cardsOption
 | cardsOptions  | Description |
 | ------------- | ------------- |
 | **perspective**   <br><sub>type: Number</sub>| (default `100`) defines the perspective used by the cards effect. The lower this value is, the more pronounced the effect will be. |
-| **fadeContent**   <br><sub>type: Boolean</sub>| (default `true` ) defines whether or not to fade the element/s containing the class `fp-content` on the leaving section/slide when switching between sections/slides. The fading will take place **before** swhiching to another section/slide so it will fade to 0 opacity showing the background of the leaving section. |
-| **fadeBackground**  <br><sub>type: Boolean</sub>| (default `true` ) defines whether or not to fade the element/s containing the class `fp-bg` on the leaving section/slide when switching between sections/slides. The fading will take place **before** swhiching to another section/slide so it will fade to 0 opacity showing the background color of the leaving section. |
+| **fadeContent**   <br><sub>type: Boolean</sub>| (default `true` ) defines whether or not to fade the element/s containing the class `fp-content` on the leaving section/slide when switching between sections/slides. The fading will take place **before** switching to another section/slide so it will fade to 0 opacity showing the background of the leaving section. |
+| **fadeBackground**  <br><sub>type: Boolean</sub>| (default `true` ) defines whether or not to fade the element/s containing the class `fp-bg` on the leaving section/slide when switching between sections/slides. The fading will take place **before** switching to another section/slide so it will fade to 0 opacity showing the background color of the leaving section. |
 
 
 ## Methods
