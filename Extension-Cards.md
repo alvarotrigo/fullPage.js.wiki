@@ -1,4 +1,4 @@
-![](https://cloud.githubusercontent.com/assets/1706326/23580315/f28edab4-00f6-11e7-90f9-81ffafd77b0e.gif)
+![](https://user-images.githubusercontent.com/1706326/55877090-68ed0b00-5b99-11e9-8994-f241f14b244b.gif)
 
 Read [Use of Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions) before using the cards option. 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/cards.html)
