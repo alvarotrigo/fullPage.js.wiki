@@ -35,7 +35,7 @@ If you want to use the same JS code for all your domains you can use an array wi
 ```js
 new fullPage('#fullpage', {
     scrollHorizontally: true,
-    scrollHorizontallyKey: ['key_for_domain1', 'key_for_domain2', 'key_for_domain3'] 
+    scrollHorizontallyKey: ['domain1_key', 'domain2_key', 'domain3_key'] 
 });
 ```
 
