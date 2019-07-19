@@ -30,7 +30,7 @@ Remember the use of extensions requires the use of [`fullpage.extensions.min.js`
 ### What to do for development environments / websites?
 No activation key is necessary for localhost and 127.0.0.1. Any other staging domains will require a license (Professional or Business) that allows to generate a new key for those.
 
-If you have a license that allows you to generate multiple activation keys you might want to use the same code for all of them. In this case you can use an array with the different keys for each domain, for example, if we are using the `scrollHorizontally` extension for 3 domains, we can do the following:
+If you have a license that allows you to generate multiple activation keys you might want to use the same JS code for all of them. In this case you can use an array with the different keys for each domain, for example, if we are using the `scrollHorizontally` extension for 3 domains, we can do the following:
 
 ```js
 new fullPage('#fullpage', {
