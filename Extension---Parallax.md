@@ -60,7 +60,7 @@ For example:
 
 | Option  | Description |
 | ------------- | ------------- |
-| **parallax**  | (default `false`). [Extension of fullPage.js](http://alvarotrigo.com/fullPage/extensions/). Defines whether or not to use the parallax backgrounds effects on sections / slides.  |
+| **parallax**  | (default `false`). [Extension of fullPage.js](http://alvarotrigo.com/fullPage/extensions/). Defines whether or not to use the parallax backgrounds effects on sections / slides. Possible values are `false`, `true`, `sections`, `slides`. 
 | **parallaxOptions:**   | (default: `{ type: 'reveal', percentage: 62, property: 'translate'}`). Allows to configure the parameters for the parallax backgrounds effect when using the option `parallax:true`.  |
 <br>
 
