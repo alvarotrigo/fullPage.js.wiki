@@ -1,0 +1,1 @@
+how to hide the anchors in url? thanks
