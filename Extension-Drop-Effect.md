@@ -4,7 +4,7 @@ Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage
 - [Option](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#option)
   - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#methods)
-
+- [Callbacks](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#callbacks)
 
 ## Option
 
@@ -54,3 +54,17 @@ Turns off the drop effect.
 
 fullpage_api.dropEffect.destroy();
 ```
+
+## Callbacks
+
+In addition to the [standard fullPage.js callbacks](https://github.com/alvarotrigo/fullPage.js#callbacks) the Drop Effect adds a couple more.
+
+### dropLeaves(origin, destination, direction)
+
+### dropLeaves(origin, destination, direction)
+Fired when the drop effect starts moving out of the viewport after completely filling it.
+
+### dropEnds(origin, destination, direction)
+Fired when the drop transition ends. Almost at the same time that `afterLoad`.
+
+Both with the same exact parameters as the [`onLeave` standard callback](https://github.com/alvarotrigo/fullPage.js#onleave-origin-destination-direction).
