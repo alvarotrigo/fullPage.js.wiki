@@ -59,12 +59,44 @@ fullpage_api.dropEffect.destroy();
 
 In addition to the [standard fullPage.js callbacks](https://github.com/alvarotrigo/fullPage.js#callbacks) the Drop Effect adds a couple more.
 
-### dropLeaves(origin, destination, direction)
-
-### dropLeaves(origin, destination, direction)
+### dropLeaves(origin, destination, direction)
 Fired when the drop effect starts moving out of the viewport after completely filling it.
 
-### dropEnds(origin, destination, direction)
+```js
+new fullpage('#fullpage', {
+	dropLeaves: function(origin, destination, direction){
+		var leavingSection = this;
+
+		if(origin.index == 1 && direction =='down'){
+			alert("Going to section 3!");
+		}
+
+		else if(origin.index == 1 && direction == 'up'){
+			alert("Going to section 1!");
+		}
+	}
+});
+```
+
+### dropEnds(origin, destination, direction)
 Fired when the drop transition ends. Almost at the same time that `afterLoad`.
+
+```js
+new fullpage('#fullpage', {
+	dropEnds: function(origin, destination, direction){
+		
+		//using index
+		if(origin.index == 2){
+			alert("Section 3 ended loading");
+		}
+
+		//using anchorLink
+		if(origin.anchor == 'secondSlide'){
+			alert("Section 2 ended loading");
+		}
+	}
+});
+```
+
 
 Both with the same exact parameters as the [`onLeave` standard callback](https://github.com/alvarotrigo/fullPage.js#onleave-origin-destination-direction).
