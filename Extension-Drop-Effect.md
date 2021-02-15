@@ -2,7 +2,7 @@ Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/dropEffect.html)
 - [Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Cards#options)
-  - [Cards Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Cards#cards-effect-options)
+  - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Cards#drop-effect-options)
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Cards#methods)
 
 
