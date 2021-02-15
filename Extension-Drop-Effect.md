@@ -1,9 +1,8 @@
 Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions) before using the drop effect option.
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/dropEffect.html)
-- [Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Cards#options)
-  - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Cards#drop-effect-options)
-- [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Cards#methods)
+- [Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
+- [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#methods)
 
 
 ## Options
