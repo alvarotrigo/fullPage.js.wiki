@@ -61,6 +61,7 @@ In addition to the [standard fullPage.js callbacks](https://github.com/alvarotri
 
 ### dropLeaves(origin, destination, direction)
 Fired when the drop effect starts moving out of the viewport after completely filling it.
+Both with the same exact parameters as the [`onLeave` standard callback](https://github.com/alvarotrigo/fullPage.js#onleave-origin-destination-direction).
 
 ```js
 new fullpage('#fullpage', {
@@ -99,4 +100,3 @@ new fullpage('#fullpage', {
 ```
 
 
-Both with the same exact parameters as the [`onLeave` standard callback](https://github.com/alvarotrigo/fullPage.js#onleave-origin-destination-direction).
