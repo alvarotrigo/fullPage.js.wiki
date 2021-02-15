@@ -2,7 +2,7 @@ Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/dropEffect.html)
 - [Option](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#option)
-- [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
+  - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#methods)
 
 
