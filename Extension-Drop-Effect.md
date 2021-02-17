@@ -3,7 +3,8 @@ Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/dropEffect.html)
 - [Option](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#option)
   - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
-- [Applying it to specific sections and directions]()
+- [Applying it to specific sections and directions](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#applying-it-to-specific-sections-and-directions)
+- [Disabling it on mobile]
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#methods)
 - [Callbacks](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#callbacks)
 
