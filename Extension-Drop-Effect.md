@@ -3,6 +3,7 @@ Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/dropEffect.html)
 - [Option](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#option)
   - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
+- [Applying it to specific sections and directions]()
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#methods)
 - [Callbacks](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#callbacks)
 
@@ -24,6 +25,31 @@ Description of the configurable options available within the option `dropEffectO
 | **speed**   <br><sub>type: Number</sub>| (default `2300`) defines the speed in milliseconds for the drop animation effect since beginning to end. |
 | **color**   <br><sub>type:[Text/Array]</sub>| (default `#F82F4D` ) defines color of the drop effect. An array of colors can be passed to define a different color for each of the sections of the page. Additional methods can be used to change the color dynamically.  |
 | **zIndex**  <br><sub>type: Number</sub>| (default `9999` ) defines value assigned to the `z-index` property for the drop effect. It allows you to control the stack order of the effect in relation with other elements on the page.  |
+
+## Applying it to specific sections and directions
+If you want to apply the effect only on certain sections or directions you can add the attribute `data-drop` on the sections where you want to apply it. The attribute accepts the following values: `all`, `up`, `down`.
+
+For example, if you only want to have the drop effect on the first section when scrolling down you can use data-drop="down" on the first section element.
+
+```html
+<div id="fullpage">
+    <div class="section" data-drop="down">Section 1</div>
+    <div class="section">Section 2</div>
+</div>
+```
+
+## Disable on mobile
+You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect. 
+Use the [responsive options available in fullPage.js](https://github.com/alvarotrigo/fullPage.js#options): `responsiveWidth` or `responsiveHeight`, where you define a threshold in pixels.
+
+```html
+new fullpage('#fullpage', {
+    dropEffect: true,
+
+    // disabling fullpage and drop effect under 1000px width
+    responsiveWidth: 1000
+}
+```
 
 ## Methods
 You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/dropEffecct.html)
