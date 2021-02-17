@@ -24,7 +24,7 @@ Description of the configurable options available within the option `dropEffectO
 | dropEffectOptions  | Description |
 | ------------- | ------------- |
 | **speed**   <br><sub>type: Number</sub>| (default `2300`) defines the speed in milliseconds for the drop animation effect since beginning to end. |
-| **color**   <br><sub>type:[Text/Array]</sub>| (default `#F82F4D` ) defines color of the drop effect. An array of colors can be passed to define a different color for each of the sections of the page. Additional methods can be used to change the color dynamically.  |
+| **color**   <br><sub>type:[Text/Array]</sub>| (default `#F82F4D` ) defines color of the drop effect. An array of colors can be passed to define a different color for each of the sections of the page (`['red', '#F82F4D', 'purple']`). Additional methods can be used to change the color dynamically.  |
 | **zIndex**  <br><sub>type: Number</sub>| (default `9999` ) defines value assigned to the `z-index` property for the drop effect. It allows you to control the stack order of the effect in relation with other elements on the page.  |
 
 ## Applying it to specific sections and directions
