@@ -1,3 +1,5 @@
+![drop-effect](https://user-images.githubusercontent.com/1706326/108238779-9027a280-7149-11eb-8c9c-03ad6065a949.gif)
+
 Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions) before using the drop effect option.
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/dropEffect.html)
