@@ -3,6 +3,7 @@
 Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensions) before using the drop effect option.
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/drop-effect.html)
+- [Video Tutorial](https://www.youtube.com/watch?v=gcpQ70VuTS0)
 - [Option](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#option)
   - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
 - [Applying it to specific sections and directions](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#applying-it-to-specific-sections-and-directions)
