@@ -1,3 +1,5 @@
+Check the [new fullPage.js Help Center](https://alvarotrigo.com/fullPage/help/). 
+
 # Index
 * [Parallax doesn't work with fullpage.js](#parallax-doesnt-work-with-fullpagejs)
 * [jQuery scrollTop function doesn't work](#jquery-scrolltop-function-doesnt-work)
