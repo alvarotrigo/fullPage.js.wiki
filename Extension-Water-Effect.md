@@ -14,8 +14,8 @@ Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage
 
 | Option  | Description |
 | ------------- | ------------- |
-| **waterEffect**  <br><sub>type:[Boolean/Text]</sub>| (default `false`). [Extension of fullPage.js](http://alvarotrigo.com/fullPage/extensions/). Possible values are `true`, `false`, `sections` or `slides`. Defines whether or not to use the drop effect on sections / slides.  |
-| **waterEffectOptions:**  <br><sub>type: Object</sub>| (default: `{ animateContent: true, onMouseMove: true}`). Allows to configure the parameters for the drop effect when using the option `dropEffect:true`.  |
+| **waterEffect**  <br><sub>type:[Boolean/Text]</sub>| (default `false`). [Extension of fullPage.js](http://alvarotrigo.com/fullPage/extensions/). Possible values are `true`, `false`, `sections` or `slides`. Defines whether or not to use the water effect on sections / slides.  |
+| **waterEffectOptions:**  <br><sub>type: Object</sub>| (default: `{ animateContent: true, onMouseMove: true}`). Allows to configure the parameters for the water effect when using the option `waterEffect:true`.  |
 
 ### Water Effect Options
 
@@ -31,11 +31,11 @@ Description of the configurable options available within the option `waterEffect
 ## Applying it to specific sections and directions
 If you want to apply the effect only on certain sections or directions you can add the attribute `data-water` on the sections where you want to apply it. The attribute accepts the following values: `all`, `up`, `down`.
 
-For example, if you only want to have the drop effect on the first section when scrolling down you can use data-water="down" on the first section element.
+For example, if you only want to have the water effect on the first section when scrolling down you can use data-water="down" on the first section element.
 
 ```html
 <div id="fullpage">
-    <div class="section" data-drop="down">Section 1</div>
+    <div class="section" data-water="down">Section 1</div>
     <div class="section">Section 2</div>
 </div>
 ```
@@ -46,9 +46,9 @@ Use the [responsive options available in fullPage.js](https://github.com/alvarot
 
 ```html
 new fullpage('#fullpage', {
-    dropEffect: true,
+    waterEffect: true,
 
-    // disabling fullpage and drop effect under 1000px width
+    // disabling fullpage and water effect under 1000px width
     responsiveWidth: 1000
 }
 ```
@@ -70,7 +70,7 @@ fullpage_api.waterEffect.setOption('animateContent', false);
 
 
 ### turnOn()
-Enables the drop effect. Useful if you need to enable it dynamically at a certain point in time.
+Enables the water effect. Useful if you need to enable it dynamically at a certain point in time.
 
 ```js
 fullpage_api.waterEffect.turnOn();
