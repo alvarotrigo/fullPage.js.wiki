@@ -25,7 +25,7 @@ Description of the configurable options available within the option `waterEffect
 
 | waterEffectOptions  | Description |
 | ------------- | ------------- |
-| **animateContent**   <br><sub>type: Boolean</sub>| (default `2300`) (default `true` ) defines whether or not to animate and fade the sections/slides content when the background animation takes place. |
+| **animateContent**   <br><sub>type: Boolean</sub>| (default `true` ) defines whether or not to animate and fade the sections/slides content when the background animation takes place. |
 | **animatOnMouseMove**   <br><sub>type: Boolean</sub>| (default `2300`) defines the speed in milliseconds for the water animation effect since beginning to end. |
 
 ## Applying it to specific sections and directions
