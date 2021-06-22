@@ -4,7 +4,7 @@ Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/water-effect.html)
 - [Option](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Water-Effect#option)
-  - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Water-Effect#options)
+  - [Water Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Water-Effect#options)
 - [Applying it to specific sections and directions](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Water-Effect#applying-it-to-specific-sections-and-directions)
 - [Disabling it on mobile](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Water-Effect#disable-on-mobile)
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Water-Effect#methods)
