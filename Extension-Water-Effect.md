@@ -44,7 +44,7 @@ For example, if you only want to have the water effect on the first section when
 You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect. 
 Use the [responsive options available in fullPage.js](https://github.com/alvarotrigo/fullPage.js#options): `responsiveWidth` or `responsiveHeight`, where you define a threshold in pixels.
 
-```html
+```js
 new fullpage('#fullpage', {
     waterEffect: true,
 
