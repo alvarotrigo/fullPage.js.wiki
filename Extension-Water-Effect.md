@@ -57,7 +57,7 @@ new fullpage('#fullpage', {
 You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/water-effect.html)
 
 ### setOption(optionName, value)
-Sets a value for a given option. `optionName` can be any of of the options available in `waterEffectOptions`. (`color`, `speed` or `zIndex`).
+Sets a value for a given option. `optionName` can be any of of the options available in `waterEffectOptions`. (`animateContent`, `animateOnMouseMove`).
 
 ```js
 //changing the value for the property `speed`
