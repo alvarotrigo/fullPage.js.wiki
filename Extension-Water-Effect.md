@@ -15,7 +15,7 @@ Read the [use of fullPage.js Extensions](https://github.com/alvarotrigo/fullPage
 | Option  | Description |
 | ------------- | ------------- |
 | **waterEffect**  <br><sub>type:[Boolean/Text]</sub>| (default `false`). [Extension of fullPage.js](http://alvarotrigo.com/fullPage/extensions/). Possible values are `true`, `false`, `sections` or `slides`. Defines whether or not to use the water effect on sections / slides.  |
-| **waterEffectOptions:**  <br><sub>type: Object</sub>| (default: `{ animateContent: true, animateOnMouseMove: true}`). Allows to configure the parameters for the water effect when using the option `waterEffect:true`.  |
+| **waterEffectOptions:**  <br><sub>type: Object</sub>| (default: `{ animateContent: true, animateOnMouseMove: true, speed: 700}`). Allows to configure the parameters for the water effect when using the option `waterEffect:true`.  |
 
 ### Water Effect Options
 
@@ -26,7 +26,8 @@ Description of the configurable options available within the option `waterEffect
 | waterEffectOptions  | Description |
 | ------------- | ------------- |
 | **animateContent**   <br><sub>type: Boolean</sub>| (default `true` ) defines whether or not to animate and fade the sections/slides content when the background animation takes place. |
-| **animateOnMouseMove**   <br><sub>type: Boolean</sub>| (default `true`) defines the speed in milliseconds for the water animation effect since beginning to end. |
+| **animateOnMouseMove**   <br><sub>type: Boolean</sub>| (default `true`) determines if there will be a small water animation on mouse move or not. |
+| **speed**   <br><sub>type: number</sub>| (default `700`) defines the speed in milliseconds for the water animation effect. |
 
 ## Applying it to specific sections and directions
 If you want to apply the effect only on certain sections or directions you can add the attribute `data-water` on the sections where you want to apply it. The attribute accepts the following values: `all`, `up`, `down`.
@@ -57,7 +58,7 @@ new fullpage('#fullpage', {
 You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/water-effect.html)
 
 ### setOption(optionName, value)
-Sets a value for a given option. `optionName` can be any of of the options available in `waterEffectOptions`. (`animateContent`, `animateOnMouseMove`).
+Sets a value for a given option. `optionName` can be any of of the options available in `waterEffectOptions`. (`animateContent`, `animateOnMouseMove`, `speed`).
 
 ```js
 //changing the value for the property `speed`
