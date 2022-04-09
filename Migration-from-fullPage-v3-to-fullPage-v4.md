@@ -114,7 +114,7 @@ controlArrowsHTML: [
 
 ### 2. New option `observer`.
 
-When `true`, fullPage.js will automatically detect changes on the DOM and re-initialize itself to adapt to the new DOM. Adding new sections/slides dynamically is now possible.
+When `true`, fullPage.js will automatically detect changes on the DOM and re-initialize itself to adapt to the new DOM. Adding new sections/slides dynamically or scrollable content inside them is now super easy.
 
 ### 3. Hiding sections is now supported
 
