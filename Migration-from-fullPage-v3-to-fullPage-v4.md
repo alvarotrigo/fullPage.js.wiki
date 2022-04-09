@@ -1,4 +1,5 @@
 fullPage.js v4 is almost fully compatible with fullPage.js v3.
+There are only a few changes that might affect you depending on your configuration:
 
 # Breaking changes
 These are the main breaking changes:
