@@ -77,21 +77,13 @@ This option was providing full compatible support for callbacks using the signat
 
 ---
 
-### 6. ScrollOverflow option won't require an external file
-
-fullPage.js v3 required the [`scrolloverflow.min.js` file](https://github.com/alvarotrigo/fullPage.js/blob/3.1.2/vendors/scrolloverflow.min.js) on top of fullpage.js to use this feature.
-
-fullPage.js v4 won't require this external file anymore. Saving the additional 37Kb and creating a better user experience by using the default scrolling bar.
-
----
-
-### 7. The option `scrollOverflowOptions` has been removed
+### 6. The option `scrollOverflowOptions` has been removed
 
 Because fullPage.js won't use the external vendor anymore, this option was also removed.
 
 ---
 
-### 8. Support for IE 9 has been dropped
+### 7. Support for IE 9 has been dropped
 
 No comments :)
 Feel free to use [fullPage.js v3](https://github.com/alvarotrigo/fullPage.js/tree/3.1.2) if you need support for legacy web browsers.
@@ -152,7 +144,15 @@ The `trigger` value can be:
 
 ---
 
-## 6. Added new callback onScrollOverflow
+### 6. ScrollOverflow option won't require an external file
+
+fullPage.js v3 required the [`scrolloverflow.min.js` file](https://github.com/alvarotrigo/fullPage.js/blob/3.1.2/vendors/scrolloverflow.min.js) on top of fullpage.js to use this feature.
+
+fullPage.js v4 won't require this external file anymore. Saving the additional 37Kb and creating a better user experience by using the default scrolling bar.
+
+---
+
+## 7. Added new callback onScrollOverflow
 
 This allows you to get the position of the scroll when scrolling inside a section/slide (when using `scrollOverflow: true`).
 
@@ -164,7 +164,7 @@ onScrollOverflow: function(section, slide, position){
 
 ---
 
-## 7. Added new callback `beforeLeave`
+## 8. Added new callback `beforeLeave`
 
 It allows you to capture the event before giving it permission to move to the next section.
 Returning `false` on this callback will cancel the movement.
@@ -183,13 +183,13 @@ new fullPage('#fullpage',
 
 ---
 
-### 8. The option `scrollOverflowReset` admits more values
+### 9. The option `scrollOverflowReset` admits more values
 
 SollOverflowReset now admits non-boolean values too. (`true`, `false`, `slides`, `sections`). Using `slides`, for example, will only reset the scroll position to the top when changing to another horizontal slide and not when sliding vertically.
 
 ---
 
-### 9. New option `scrollOverflowMacStyle`
+### 10. New option `scrollOverflowMacStyle`
 
 When using the scrollbar, as we are now using the default scroll, it can look a bit less stylish on windows devices.
 You can choose to use a more subtle scroll bar like the one used on Apple devices by using turning on `scrollOverflowMacStyle`.
