@@ -1,15 +1,6 @@
 fullPage.js v4 is almost fully compatible with fullPage.js v3.
 
-<details>
-  <summary>Click to expand!</summary>
-  
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
-</details>
-## Breaking changes
+# Breaking changes
 These are the main breaking changes:
 
 ### 1. The option `verticalCentered` is no longer creating a wrapper
@@ -109,4 +100,77 @@ Feel free to use [fullPage.js v3](https://github.com/alvarotrigo/fullPage.js/tre
 
 # New features in fullPage.js v4
 
-### 
+### 1. Customizable navigating arrows
+
+Left and right arrows for slides are now customizable.
+You can pass the HTML code on an array of 2 values on the option controlArrowsHTML. First position for the left, 2nd for the right arrow.
+
+```js
+controlArrowsHTML: [
+  '<img src="https://img.icons8.com/ios-filled/50/000000/reply-arrow.png"/>',
+  '<img src="https://img.icons8.com/ios-glyphs/30/000000/arrow.png"/>'
+],
+```
+
+### 2. New option `observer`.
+
+When `true`, fullPage.js will automatically detect changes on the DOM and re-initialize itself to adapt to the new DOM. Adding new sections/slides dynamically is now possible.
+
+### 3. Hiding sections is now supported
+
+fullPage.js will detect sections getting hidden when resizing the viewport and completely ignore them when hidden.
+
+### 4. Normal page after fullPage.js
+
+You will be able to scroll beyond fullPage.js container and have a normal page underneath it.
+
+### 5. Added a `trigger` param in all callbacks
+
+```js
+afterLoad: function(origin, destination, direction, trigger){
+    console.warn("afterLoad. Trigger: " + trigger );
+},
+```
+
+Now you can know what action is triggering the scroll.
+The `trigger` value can be:
+
+- `slideArrow`
+- `verticalNav`
+- `horizontalNav`
+- `keydown`
+- `wheel`
+- `menu`
+
+## 6. Added new callback onScrollOverflow
+
+This allows you to get the position of the scroll when scrolling inside a section/slide (when using `scrollOverflow: true`).
+
+```js
+onScrollOverflow: function(section, slide, position){
+    console.log(position);
+},
+```
+
+## 7. Added new callback `beforeLeave`
+
+```js
+let cont = 0;
+
+new fullPage('#fullpage',
+    // example preventing scroll until we scroll 4 times
+    beforeLeave: function(origin, destination, direction, trigger){
+        cont++;
+        return cont === 4;
+    }
+}
+```
+
+### 8. The option `scrollOverflowReset` admits more values
+
+SollOverflowReset now admits non-boolean values too. (`true`, `false`, `slides`, `sections`). Using `slides`, for example, will only reset the scroll position to the top when changing to another horizontal slide and not when sliding vertically.
+
+### 9. New option `scrollOverflowMacStyle`
+
+When using the scrollbar, as we are now using the default scroll, it can look a bit less stylish on windows devices.
+You can choose to use a more subtle scroll bar like the one used on Apple devices by using turning on `scrollOverflowMacStyle`.
