@@ -112,17 +112,25 @@ controlArrowsHTML: [
 ],
 ```
 
+---
+
 ### 2. New option `observer`.
 
 When `true`, fullPage.js will automatically detect changes on the DOM and re-initialize itself to adapt to the new DOM. Adding new sections/slides dynamically or scrollable content inside them is now super easy.
+
+---
 
 ### 3. Hiding sections is now supported
 
 fullPage.js will detect sections getting hidden when resizing the viewport and completely ignore them when hidden.
 
+---
+
 ### 4. Normal page after fullPage.js
 
 You will be able to scroll beyond fullPage.js container and have a normal page underneath it.
+
+---
 
 ### 5. Added a `trigger` param in all callbacks
 
@@ -142,6 +150,8 @@ The `trigger` value can be:
 - `wheel`
 - `menu`
 
+---
+
 ## 6. Added new callback onScrollOverflow
 
 This allows you to get the position of the scroll when scrolling inside a section/slide (when using `scrollOverflow: true`).
@@ -151,6 +161,8 @@ onScrollOverflow: function(section, slide, position){
     console.log(position);
 },
 ```
+
+---
 
 ## 7. Added new callback `beforeLeave`
 
@@ -166,9 +178,13 @@ new fullPage('#fullpage',
 }
 ```
 
+---
+
 ### 8. The option `scrollOverflowReset` admits more values
 
 SollOverflowReset now admits non-boolean values too. (`true`, `false`, `slides`, `sections`). Using `slides`, for example, will only reset the scroll position to the top when changing to another horizontal slide and not when sliding vertically.
+
+---
 
 ### 9. New option `scrollOverflowMacStyle`
 
