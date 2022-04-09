@@ -166,6 +166,9 @@ onScrollOverflow: function(section, slide, position){
 
 ## 7. Added new callback `beforeLeave`
 
+It allows you to capture the event before giving it permission to move to the next section.
+Returning `false` on this callback will cancel the movement.
+
 ```js
 let cont = 0;
 
