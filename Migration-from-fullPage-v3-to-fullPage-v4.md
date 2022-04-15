@@ -2,6 +2,10 @@ fullPage.js v4 is almost fully compatible with fullPage.js v3.
 
 There are only a few changes that might affect you depending on your configuration:
 
+- [Breaking changes](https://github.com/alvarotrigo/fullPage.js/wiki/Migration-from-fullPage-v3-to-fullPage-v4#breaking-changes)
+- [New features in fullPage.js v4](https://github.com/alvarotrigo/fullPage.js/wiki/Migration-from-fullPage-v3-to-fullPage-v4#new-features-in-fullpagejs-v4)
+- [FAQs](https://github.com/alvarotrigo/fullPage.js/wiki/Migration-from-fullPage-v3-to-fullPage-v4#FAQs)
+
 # Breaking changes
 These are the main breaking changes:
 
@@ -203,3 +207,10 @@ SollOverflowReset now admits non-boolean values too. (`true`, `false`, `slides`,
 
 When using the scrollbar, as we are now using the default scroll, it can look a bit less stylish on windows devices.
 You can choose to use a more subtle scroll bar like the one used on Apple devices by using turning on `scrollOverflowMacStyle`.
+
+## FAQs
+
+- [fullPage Suddenly Getting "Unlicensed Extension](https://alvarotrigo.com/fullPage/help/fullpage-suddenly-getting-unlicensed-extension-solution/)
+- [fullPage Suddenly Stopped Working And Page Broke](https://alvarotrigo.com/fullPage/help/fullpage-suddenly-stopped-working-and-page-broke-solution/)
+- [Why update to version 4](https://alvarotrigo.com/fullPage/help/why-update-to-fullpage-js-version-4/)
+- [How to find out what version you are using](https://alvarotrigo.com/fullPage/help/find-what-fullpage-js-version-you-are-using/)
