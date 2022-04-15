@@ -5,7 +5,15 @@ There are only a few changes that might affect you depending on your configurati
 # Breaking changes
 These are the main breaking changes:
 
-### 1. The option `verticalCentered` is no longer creating a wrapper
+### 1. The option `licenseKey` is not compatible
+
+fullPage version 3  and fullPage.js version 4 use a different kind of license. 
+
+In order to use fullPage.js version 4 you'll need to acquire a new one by buying it from the <a href="https://alvarotrigo.com/fullPage/pricing/"  target="_blank">fullPage pricing page</a>.
+
+You can still use version 3 instead if you prefer not to update.
+
+### 2. The option `verticalCentered` is no longer creating a wrapper
 
 It uses flexbox to align the content vertically instead of `display: table-cell`.
 
@@ -51,7 +59,7 @@ It uses flexbox to align the content vertically instead of `display: table-cell`
 ```
 ---
 
-### 2. Extensions for v3 won't be compatible with v4
+### 3. Extensions for v3 won't be compatible with v4
 
 The way the license is validated has changed and most extension have suffered from changed to adapt them to the new version 4.
 
@@ -59,33 +67,33 @@ Nevertheless, there will be a 50% discount for previous customers and those who 
 
 ---
 
-### 3. The option `fitToSectionDelay` has been removed
+### 4. The option `fitToSectionDelay` has been removed
 
 fullPage.js v4 will make use of CSS snaps to fit sections automatically when using the option `fitToSection: true`.
 This makes the use of `fitToSectionDelay` unnecessary and unfeasible to implement. 
 
 ---
 
-### 4. Sections & Slides are no longer using `height` 
+### 5. Sections & Slides are no longer using `height` 
 
 fullPage.js v3 sections/slides using an inline attribute with the height of the viewport. (`height="850px"`).
 fullPage.js v4 sections/slides will now be using the automatically calculated value of `100vh` or `100%` (if `scrollOverflow` is necessary). 
 
 ---
 
-### 5. The option `v2compatible` has been removed.
+### 6. The option `v2compatible` has been removed.
 
 This option was providing full compatible support for callbacks using the signature/params of fullpage.js version 2. 
 
 ---
 
-### 6. The option `scrollOverflowOptions` has been removed
+### 7. The option `scrollOverflowOptions` has been removed
 
 Because fullPage.js won't use the external vendor anymore, this option was also removed.
 
 ---
 
-### 7. Support for IE 9 has been dropped
+### 8. Support for IE 9 has been dropped
 
 No comments :)
 Feel free to use [fullPage.js v3](https://github.com/alvarotrigo/fullPage.js/tree/3.1.2) if you need support for legacy web browsers.
