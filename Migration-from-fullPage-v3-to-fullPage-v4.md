@@ -38,7 +38,7 @@ It uses flexbox to align the content vertically instead of `display: table-cell`
 ```
 
 ```html
-<div class="section fp-table" style=""height: 503px;">
+<div class="section fp-table" style="height: 503px;">
    <div class="fp-tableCell" style="height: 503px;"> <!-- dynamically created wrapper -->
       Vertically centerd
    </div>
