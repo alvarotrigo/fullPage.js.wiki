@@ -1,0 +1,1 @@
+fullpage.scrollHorizontally.min
