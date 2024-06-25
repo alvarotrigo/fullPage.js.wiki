@@ -10,7 +10,7 @@ Check the [new fullPage.js Help Center](https://alvarotrigo.com/fullPage/help/) 
 * [My javascript/jQuery events don't work anymore when using fullPage.js](#my-javascriptjquery-events-dont-work-anymore-when-using-fullpagejs)
 * [How can I set fullscreen videos/backgrounds](#how-can-i-set-fullscreen-videos--backgrounds)
 * [Fullpage.js jumps one section](#fullpagejs-jumps-one-section)
-* [Is it possible to scroll automatically through sections/slides?](#is-it-possible-to-scroll-automatically-through-sections--slides)
+* [Is it possible to scroll automatically through sections/slides?](#is-it-possible-to-scroll-automatically-through-sections-slides)
 * [Element gets briefly hidden behind video while scrolling](#element-gets-briefly-hidden-behind-video-while-scrolling)
 
 
