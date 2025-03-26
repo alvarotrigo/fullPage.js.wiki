@@ -11,12 +11,45 @@ Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#methods)
 - [Callbacks](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#callbacks)
 
-## Option
+# Effects Options Documentation
 
 | Option  | Description |
 | ------------- | ------------- |
 | **effects**  <br><sub>type:[Boolean/String]</sub>| (default `false`). Enables or configures the effects extension. Possible values are `false`, `true`, or a preset name as string to use predefined effect settings. |
 | **effectsOptions:**  <br><sub>type: Object</sub>| (default: `{}`). Allows to configure the parameters for the effects when using `effects:true`. Available options detailed below. |
+
+## Available Presets
+
+Instead of configuring all options manually, you can use one of these predefined presets by passing its name as a string to the `effects` option:
+
+- `stack` - Stacks sections on top of each other
+- `stackCover` - Sections cover the previous ones while stacking
+- `scale` - Scales sections while moving
+- `scaleFade` - Combines scaling with fade effect
+- `cover` - Sections slide over previous ones
+- `coverInverted` - Inverted version of the cover effect
+- `coverZoom` - Cover effect with zoom animation
+- `coverZoomInverted` - Inverted version of coverZoom
+- `door` - 3D door opening effect
+- `zoomStack` - Combines zoom with stacking
+- `zoom` - Simple zoom effect
+- `vortex` - Rotating vortex effect
+- `focus` - Focus/unfocus effect while scrolling
+- `stackFade` - Stack effect with fade
+- `elastic` - Elastic movement effect
+- `carousel3d` - 3D carousel rotation
+- `cube` - 3D cube rotation
+- `innerCube` - Inner cube rotation effect
+- `push` - Push effect between sections
+- `zoomOut` - Zoom out animation
+- `fadeStack` - Fade effect with stacking
+
+Example usage:
+```javascript
+new fullpage('#fullpage', {
+    effects: 'coverZoom'  // Using a preset
+});
+```
 
 ## Effects Options Parameters
 
