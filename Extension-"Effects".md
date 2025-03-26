@@ -51,6 +51,326 @@ new fullpage('#fullpage', {
 });
 ```
 
+### Preset Configurations
+
+Click on each preset to see its detailed configuration. You can copy and modify these configurations when using `effectsOptions`:
+
+<details>
+<summary><strong>stack</strong> - Stacks sections on top of each other</summary>
+
+```javascript
+{
+    scale: {
+        past: 1,
+        future: 1
+    },
+    useShadow: true,
+    offset: {
+        past: -100,
+        future: 0
+    },
+    opacity: {
+        past: 1,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
+}
+```
+</details>
+
+<details>
+<summary><strong>stackCover</strong> - Sections cover the previous ones while stacking</summary>
+
+```javascript
+{
+    scale: {
+        past: 1,
+        future: 1
+    },
+    useShadow: true,
+    offset: {
+        past: 0,
+        future: 100
+    },
+    opacity: {
+        past: 1,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'natural'
+}
+```
+</details>
+
+<details>
+<summary><strong>scale</strong> - Scales sections while moving</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.85,
+        future: 1
+    },
+    useShadow: true,
+    offset: {
+        past: -100,
+        future: 0
+    },
+    opacity: {
+        past: 1,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
+}
+```
+</details>
+
+<details>
+<summary><strong>scaleFade</strong> - Combines scaling with fade effect</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.8,
+        future: 1
+    },
+    useShadow: false,
+    offset: {
+        past: -80,
+        future: 0
+    },
+    opacity: {
+        past: 0,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
+}
+```
+</details>
+
+<details>
+<summary><strong>cover</strong> - Sections slide over previous ones</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.8,
+        future: 1
+    },
+    useShadow: true,
+    offset: {
+        past: 0,
+        future: 100
+    },
+    opacity: {
+        past: 0,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'natural'
+}
+```
+</details>
+
+<details>
+<summary><strong>coverZoom</strong> - Cover effect with zoom animation</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.5,
+        future: 1
+    },
+    useShadow: true,
+    skew: 0,
+    offset: {
+        past: 0,
+        future: 100
+    },
+    delay: {
+        past: 0,
+        future: 400
+    },
+    easing: {
+        past: 'cubic-bezier(0.645, 0.045, 0.355, 1.000)'
+    },
+    visibility: {
+        past: 'hidden'
+    },
+    zIndex: 'natural',
+    opacity: {
+        past: 1,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)'
+}
+```
+</details>
+
+<details>
+<summary><strong>door</strong> - 3D door opening effect</summary>
+
+```javascript
+{
+    perspective: 500,
+    scale: {
+        past: 1,
+        future: 1
+    },
+    easing: {
+        past: 'cubic-bezier(0.645, 0.045, 0.355, 1.000)'
+    },
+    useShadow: false,
+    offset: {
+        past: 0,
+        future: 100
+    },
+    rotate: {
+        past: '1, 0, 0, -10deg',
+        future: '1, 0, 0, 3deg'
+    },
+    transformOrigin: {
+        past: '50% 0%',
+        future: '50% 0%'
+    },
+    opacity: {
+        past: 0.2,
+        future: 1
+    },
+    delay: {
+        past: 0,
+        future: 300
+    },
+    visibility: {
+        past: 'hidden'
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'natural'
+}
+```
+</details>
+
+<details>
+<summary><strong>carousel3d</strong> - 3D carousel rotation</summary>
+
+```javascript
+{
+    perspective: 1000,
+    scale: {
+        past: 0.8,
+        future: 0.8
+    },
+    useShadow: false,
+    offset: {
+        past: -100,
+        future: 100
+    },
+    rotate: {
+        past: '1, 0, 0, -30deg',
+        future: '1, 0, 0, 30deg'
+    },
+    transformOrigin: {
+        past: '50% 50%',
+        future: '50% 50%'
+    },
+    opacity: {
+        past: 0,
+        future: 0
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
+}
+```
+</details>
+
+<details>
+<summary><strong>cube</strong> - 3D cube rotation</summary>
+
+```javascript
+{
+    perspective: 300,
+    scale: {
+        past: 1,
+        future: 1
+    },
+    useShadow: false,
+    offset: {
+        past: -100,
+        future: 100
+    },
+    rotate: {
+        past: '1, 0, 0, 30deg',
+        future: '1, 0, 0, -30deg'
+    },
+    transformOrigin: {
+        past: '50% 100%',
+        future: '50% 0%'
+    },
+    opacity: {
+        past: 1,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
+}
+```
+</details>
+
+<details>
+<summary><strong>vortex</strong> - Rotating vortex effect</summary>
+
+```javascript
+{
+    scale: {
+        past: 1.3,
+        future: 0.7
+    },
+    rotate: {
+        past: '0, 0, 1, -3deg',
+        future: '0, 0, 1, 3deg'
+    },
+    useShadow: false,
+    offset: {
+        past: 0,
+        future: 0
+    },
+    opacity: {
+        past: 0,
+        future: 0
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
+}
+```
+</details>
+
+<details>
+<summary><strong>focus</strong> - Focus/unfocus effect while scrolling</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.8,
+        future: 0.8
+    },
+    useShadow: false,
+    offset: {
+        past: -100,
+        future: 100
+    },
+    opacity: {
+        past: 0,
+        future: 0
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
+}
+```
+</details>
+
 ## Effects Options Parameters
 
 | Option  | Description |
