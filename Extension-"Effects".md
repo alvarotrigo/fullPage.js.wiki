@@ -1,0 +1,144 @@
+![slider-effects](https://user-images.githubusercontent.com/1706326/108238779-9027a280-7149-11eb-8c9c-03ad6065a949.gif)
+
+Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#use-extensions) before using the `effects` option.
+
+- [Live demo](http://alvarotrigo.com/fullPage/extensions/slider-effects.html)
+- [Video Tutorial](https://www.youtube.com/watch?v=gcpQ70VuTS0)
+- [Option](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#option)
+  - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
+- [Applying it to specific sections and directions](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#applying-it-to-specific-sections-and-directions)
+- [Disabling it on mobile](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#disable-on-mobile)
+- [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#methods)
+- [Callbacks](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#callbacks)
+
+## Option
+
+| Option  | Description |
+| ------------- | ------------- |
+| **effects**  <br><sub>type:[Boolean/String]</sub>| (default `false`). Enables or configures the effects extension. Possible values are `false`, `true`, or a preset name as string to use predefined effect settings. |
+| **effectsOptions:**  <br><sub>type: Object</sub>| (default: `{}`). Allows to configure the parameters for the effects when using `effects:true`. Available options detailed below. |
+
+## Effects Options Parameters
+
+| Option  | Description |
+| ------------- | ------------- |
+| **scale**  | (default: `1`). Controls the scaling factor for sections. `past` affects sections that have moved up, `future` affects sections that will move up. Values are numbers where 1 represents normal size. |
+| **offset**  | (default: `0`). Defines the Y-axis offset in pixels for sections. `past` determines how far up previous sections move, `future` determines how far down upcoming sections start. |
+| **opacity**  | (default: `1`). Sets the opacity level for sections. `past` controls visibility of sections that moved up, `future` controls sections that will move up. Values range from 0 to 1. |
+| **delay**  | (default: `0`). Specifies animation delay in milliseconds for sections. `past` sets delay for sections moving up, `future` sets delay for upcoming sections. |
+| **visibility**  | (default: `visible`). Determines if past sections remain visible after moving out of view. Currently only supports `past` property with 'hidden' value. |
+| **rotate**  | (default: `0, 0, 0, 0`). Defines 3D rotation for sections using rotate3d transform. Format is 'x, y, z, angle'. `past` rotates previous sections, `future` rotates upcoming sections. |
+| **transformOrigin**  | (default: `50% 100%` for past, `50% 0%` for future). Sets the origin point for transformations. |
+| **perspective**  | (default: `1000`). Defines the perspective depth for 3D transforms in pixels. Higher values create less dramatic 3D effects. |
+| **zIndex**  | (default: `natural`). Determines z-index stacking order. Can be "natural" (lower sections have lower z-index) or "inverted" (lower sections have higher z-index). |
+| **skew**  | (default: `0`). Applies a skew transformation to sections in degrees. A value of 0 means no skew. |
+| **useShadow**  | (default: `false`). Boolean flag to enable/disable drop shadow effect on sections during movement. |
+| **shadow**  | (default: CSS shadow value). Customizes the CSS shadow property for sections. |
+
+## Complete Options Structure
+
+Below is the complete structure of the `effectsOptions` object showing all available options and their organization. This provides a quick overview of how to structure your configuration:
+
+```javascript
+const effectsOptions = {
+    // Scale transformation (1 = normal size)
+    scale: { 
+        past: 1,    // Scale for sections that moved up
+        future: 1   // Scale for sections that will move up
+    },
+
+    // Vertical offset in pixels
+    offset: { 
+        past: 0,    // How far up previous sections move
+        future: 0   // Starting position for upcoming sections
+    },
+
+    // Opacity values (0 to 1)
+    opacity: { 
+        past: 1,    // Opacity for sections that moved up
+        future: 1   // Opacity for sections that will move up
+    },
+
+    // Animation delay in milliseconds
+    delay: { 
+        past: 0,    // Delay for sections moving up
+        future: 0   // Delay for upcoming sections
+    },
+
+    // Visibility settings
+    visibility: { 
+        past: 'visible'  // Can be 'visible' or 'hidden'
+    },
+
+    // 3D rotation (format: 'x, y, z, angle')
+    rotate: {
+        past: '0, 0, 0, 0',
+        future: '0, 0, 0, 0'
+    },
+
+    // Transform origin point
+    transformOrigin: {
+        past: '50% 100%',    // Bottom center
+        future: '50% 0%'     // Top center
+    },
+
+    // 3D perspective depth (pixels)
+    perspective: 1000,
+
+    // Z-index stacking strategy
+    zIndex: 'natural',       // or 'inverted'
+
+    // Skew transformation (degrees)
+    skew: 0,
+
+    // Shadow effects
+    useShadow: false,
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)'
+}
+```
+
+This configuration object gives you complete control over the animation and appearance of your sections. Most properties support both `past` and `future` values to create different effects for sections moving up versus those about to move. You can customize as many or as few of these options as needed - any omitted options will use their default values.
+
+## Disable on mobile
+You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect. 
+Use the [responsive options available in fullPage.js](https://alvarotrigo.com/fullPage/docs/#responsivewidth): `responsiveWidth` or `responsiveHeight`, where you define a threshold in pixels.
+
+```html
+new fullpage('#fullpage', {
+    effects: 'focus',
+
+    // disabling fullpage and slider effects under 1000px width
+    responsiveWidth: 1000
+}
+```
+
+## Methods
+You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/slider-effects.html)
+
+### setOption(optionName, value)
+Sets a value for a given option. `optionName` can be any of of the options available in `dropEffectOptions`. (`color`, `speed` or `zIndex`).
+
+```js
+// setting a new value for the delay.past option
+fullpage_api.dropEffect.setOption('options', {delay: {past: 200}});
+
+
+// setting a new effect using a preset name
+fullpage_api.dropEffect.setOption('preset', 'vortex');
+```
+---
+
+
+### turnOn()
+Enables the drop effect. Useful if you need to enable it dynamically at a certain point in time.
+
+```js
+fullpage_api.effecs.turnOn();
+```
+---
+### turnOff()
+Turns off the drop effect.
+```javascript
+
+fullpage_api.effecs.turnOff();
+```
