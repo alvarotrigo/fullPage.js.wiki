@@ -372,6 +372,45 @@ new fullpage('#fullpage', {
 | **useShadow**  | (default: `false`). Boolean flag to enable/disable drop shadow effect on sections during movement. |
 | **shadow**  | (default: CSS shadow value). Customizes the CSS shadow property for sections. |
 
+Here's a complete example object showing all possible effect parameters:
+
+```javascript
+const effectsOptions = {
+    scale: {
+        past: 0.8,     // Scale for sections that moved up
+        future: 1      // Scale for sections that will move up
+    },
+    offset: {
+        past: -100,    // Y-axis offset in pixels for sections that moved up
+        future: 100    // Y-axis offset for sections that will move up
+    },
+    opacity: {
+        past: 0.5,     // Opacity for sections that moved up (0-1)
+        future: 1      // Opacity for sections that will move up (0-1)
+    },
+    delay: {
+        past: 200,     // Animation delay in ms for sections moving up
+        future: 300    // Animation delay for upcoming sections
+    },
+    visibility: {
+        past: 'hidden' // Visibility of past sections ('visible' or 'hidden')
+    },
+    rotate: {
+        past: '1, 0, 0, -30deg',    // 3D rotation for past sections (x, y, z, angle)
+        future: '1, 0, 0, 30deg'    // 3D rotation for future sections
+    },
+    transformOrigin: {
+        past: '50% 100%',    // Transform origin point for past sections
+        future: '50% 0%'     // Transform origin point for future sections
+    },
+    perspective: 1000,       // 3D transform perspective depth in pixels
+    zIndex: 'natural',       // Section stacking order ('natural' or 'inverted')
+    skew: 0,                // Skew transformation in degrees
+    useShadow: true,        // Enable/disable shadow effect
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)'  // Custom shadow CSS value
+};
+```
+
 ## Disable on mobile
 You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect. 
 Use the [responsive options available in fullPage.js](https://alvarotrigo.com/fullPage/docs/#responsivewidth): `responsiveWidth` or `responsiveHeight`, where you define a threshold in pixels.
