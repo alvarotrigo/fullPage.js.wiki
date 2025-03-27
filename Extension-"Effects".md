@@ -372,6 +372,8 @@ new fullpage('#fullpage', {
 | **useShadow**  | (default: `false`). Boolean flag to enable/disable drop shadow effect on sections during movement. |
 | **shadow**  | (default: CSS shadow value). Customizes the CSS shadow property for sections. |
 
+
+### Options Parameters Overview
 Here's a complete example object showing all possible effect parameters:
 
 ```javascript
