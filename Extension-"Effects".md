@@ -20,40 +20,7 @@ Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#
 
 ## Available Presets
 
-Instead of configuring all options manually, you can use one of these predefined presets by passing its name as a string to the `effects` option:
-
-- `stack` - Stacks sections on top of each other
-- `stackCover` - Sections cover the previous ones while stacking
-- `scale` - Scales sections while moving
-- `scaleFade` - Combines scaling with fade effect
-- `cover` - Sections slide over previous ones
-- `coverInverted` - Inverted version of the cover effect
-- `coverZoom` - Cover effect with zoom animation
-- `coverZoomInverted` - Inverted version of coverZoom
-- `door` - 3D door opening effect
-- `zoomStack` - Combines zoom with stacking
-- `zoom` - Simple zoom effect
-- `vortex` - Rotating vortex effect
-- `focus` - Focus/unfocus effect while scrolling
-- `stackFade` - Stack effect with fade
-- `elastic` - Elastic movement effect
-- `carousel3d` - 3D carousel rotation
-- `cube` - 3D cube rotation
-- `innerCube` - Inner cube rotation effect
-- `push` - Push effect between sections
-- `zoomOut` - Zoom out animation
-- `fadeStack` - Fade effect with stacking
-
-Example usage:
-```javascript
-new fullpage('#fullpage', {
-    effects: 'coverZoom'  // Using a preset
-});
-```
-
-### Preset Configurations
-
-Click on each preset to see its detailed configuration. You can copy and modify these configurations when using `effectsOptions`:
+Instead of configuring all options manually, you can use one of these predefined presets by passing its name as a string to the `effects` option. Click on each preset to see its detailed configuration:
 
 <details>
 <summary><strong>stack</strong> - Stacks sections on top of each other</summary>
@@ -371,6 +338,23 @@ Click on each preset to see its detailed configuration. You can copy and modify 
 ```
 </details>
 
+Example usage:
+```javascript
+new fullpage('#fullpage', {
+    effects: 'coverZoom'  // Using a preset
+});
+
+// Or with custom options:
+new fullpage('#fullpage', {
+    effects: true,
+    effectsOptions: {
+        scale: { past: 0.7, future: 1 },
+        offset: { past: -100, future: 100 },
+        opacity: { past: 0.2, future: 1 }
+    }
+});
+```
+
 ## Effects Options Parameters
 
 | Option  | Description |
@@ -387,70 +371,6 @@ Click on each preset to see its detailed configuration. You can copy and modify 
 | **skew**  | (default: `0`). Applies a skew transformation to sections in degrees. A value of 0 means no skew. |
 | **useShadow**  | (default: `false`). Boolean flag to enable/disable drop shadow effect on sections during movement. |
 | **shadow**  | (default: CSS shadow value). Customizes the CSS shadow property for sections. |
-
-## Complete Options Structure
-
-Below is the complete structure of the `effectsOptions` object showing all available options and their organization. This provides a quick overview of how to structure your configuration:
-
-```javascript
-const effectsOptions = {
-    // Scale transformation (1 = normal size)
-    scale: { 
-        past: 1,    // Scale for sections that moved up
-        future: 1   // Scale for sections that will move up
-    },
-
-    // Vertical offset in pixels
-    offset: { 
-        past: 0,    // How far up previous sections move
-        future: 0   // Starting position for upcoming sections
-    },
-
-    // Opacity values (0 to 1)
-    opacity: { 
-        past: 1,    // Opacity for sections that moved up
-        future: 1   // Opacity for sections that will move up
-    },
-
-    // Animation delay in milliseconds
-    delay: { 
-        past: 0,    // Delay for sections moving up
-        future: 0   // Delay for upcoming sections
-    },
-
-    // Visibility settings
-    visibility: { 
-        past: 'visible'  // Can be 'visible' or 'hidden'
-    },
-
-    // 3D rotation (format: 'x, y, z, angle')
-    rotate: {
-        past: '0, 0, 0, 0',
-        future: '0, 0, 0, 0'
-    },
-
-    // Transform origin point
-    transformOrigin: {
-        past: '50% 100%',    // Bottom center
-        future: '50% 0%'     // Top center
-    },
-
-    // 3D perspective depth (pixels)
-    perspective: 1000,
-
-    // Z-index stacking strategy
-    zIndex: 'natural',       // or 'inverted'
-
-    // Skew transformation (degrees)
-    skew: 0,
-
-    // Shadow effects
-    useShadow: false,
-    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)'
-}
-```
-
-This configuration object gives you complete control over the animation and appearance of your sections. Most properties support both `past` and `future` values to create different effects for sections moving up versus those about to move. You can customize as many or as few of these options as needed - any omitted options will use their default values.
 
 ## Disable on mobile
 You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect. 
