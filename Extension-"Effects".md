@@ -338,6 +338,25 @@ Instead of configuring all options manually, you can use one of these predefined
 ```
 </details>
 
+<details>
+<summary><strong>inertia</strong> - Smooth inertia-based sliding effect</summary>
+
+```javascript
+{
+    useShadow: false,
+    skew: 5,
+    offset: {
+        past: -100,
+        future: 100
+    },
+    delay: {
+        past: 0,
+        future: 100
+    }
+}
+```
+</details>
+
 Example usage:
 ```javascript
 new fullpage('#fullpage', {
