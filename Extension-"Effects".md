@@ -3,7 +3,7 @@
 Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#use-extensions) before using the `effects` option.
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/slider-effects.html)
-- [Available Presets](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#available-presets)
+- [20+ Available Presets](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#20-available-presets)
 - [Effect Options Parameters](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#effects-options-parameters)
   - [Option Parameters Overview](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#options-parameters-overview)ç
 - [Disable on Mobile](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#disable-on-mobile)
