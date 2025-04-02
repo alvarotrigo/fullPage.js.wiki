@@ -739,7 +739,7 @@ const effectsOptions = {
 You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect. 
 Use the [responsive options available in fullPage.js](https://alvarotrigo.com/fullPage/docs/#responsivewidth): `responsiveWidth` or `responsiveHeight`, where you define a threshold in pixels.
 
-```html
+```js
 new fullpage('#fullpage', {
     effects: 'focus',
 
