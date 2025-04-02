@@ -1,9 +1,8 @@
-![slider-effects](https://github.com/user-attachments/assets/f7b1d6e0-a261-4d7e-bf64-940b281ac08b)
+![slider-effects](https://user-images.githubusercontent.com/1706326/108238779-9027a280-7149-11eb-8c9c-03ad6065a949.gif)
 
 Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#use-extensions) before using the `effects` option.
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/slider-effects.html)
-- [Video Tutorial](https://www.youtube.com/watch?v=gcpQ70VuTS0)
 - [Option](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#option)
   - [Drop Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#options)
 - [Applying it to specific sections and directions](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Drop-Effect#applying-it-to-specific-sections-and-directions)
@@ -353,6 +352,311 @@ Instead of configuring all options manually, you can use one of these predefined
         past: 0,
         future: 100
     }
+}
+```
+</details>
+
+<details>
+<summary><strong>coverInverted</strong> - Cover effect with inverted direction</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.8,
+        future: 1
+    },
+    useShadow: true,
+    offset: {
+        past: 0,
+        future: -100
+    },
+    opacity: {
+        past: 0,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'natural'
+}
+```
+</details>
+
+<details>
+<summary><strong>coverZoomInverted</strong> - Cover zoom effect with inverted direction</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.5,
+        future: 1
+    },
+    useShadow: true,
+    skew: 0,
+    offset: {
+        past: 0,
+        future: -100
+    },
+    delay: {
+        past: 0,
+        future: 400
+    },
+    easing: {
+        past: 'cubic-bezier(0.645, 0.045, 0.355, 1.000)'
+    },
+    visibility: {
+        past: 'hidden'
+    },
+    zIndex: 'natural',
+    opacity: {
+        past: 1,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)'
+}
+```
+</details>
+
+<details>
+<summary><strong>zoomStack</strong> - Stack effect with zoom animation</summary>
+
+```javascript
+{
+    scale: {
+        past: 1,
+        future: 2
+    },
+    useShadow: false,
+    skew: 0,
+    offset: {
+        past: -100,
+        future: 100
+    },
+    delay: {
+        past: 0,
+        future: 0
+    },
+    visibility: {
+        past: 'hidden'
+    },
+    zIndex: 'inverted',
+    opacity: {
+        past: 1,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)'
+}
+```
+</details>
+
+<details>
+<summary><strong>zoom</strong> - Simple zoom effect</summary>
+
+```javascript
+{
+    scale: {
+        past: 1.3,
+        future: 1.3
+    },
+    useShadow: false,
+    offset: {
+        past: 0,
+        future: 0
+    },
+    opacity: {
+        past: 0,
+        future: 0
+    },
+    easing: {
+        past: 'cubic-bezier(0.645, 0.045, 0.355, 1.000)',
+        future: 'cubic-bezier(0.645, 0.045, 0.355, 1.000)'
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
+}
+```
+</details>
+
+<details>
+<summary><strong>stackFade</strong> - Stack effect with fade animation</summary>
+
+```javascript
+{
+    scale: {
+        past: 1,
+        future: 1
+    },
+    useShadow: false,
+    skew: 0,
+    offset: {
+        past: -100,
+        future: 20
+    },
+    delay: {
+        past: 0,
+        future: 100
+    },
+    visibility: {
+        past: 'hidden'
+    },
+    zIndex: 'inverted',
+    opacity: {
+        past: 1,
+        future: 0
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)'
+}
+```
+</details>
+
+<details>
+<summary><strong>elastic</strong> - Elastic stretching effect</summary>
+
+```javascript
+{
+    scale: {
+        past: '1, 4',
+        future: '1, 4'
+    },
+    useShadow: false,
+    skew: 0,
+    offset: {
+        past: -100,
+        future: 100
+    },
+    delay: {
+        past: 0,
+        future: 100
+    },
+    transformOrigin: {
+        past: '50% 100%',
+        future: '50% 0%'
+    },
+    visibility: {
+        past: 'hidden'
+    },
+    zIndex: 'inverted',
+    opacity: {
+        past: 1,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)'
+}
+```
+</details>
+
+<details>
+<summary><strong>innerCube</strong> - Inner cube rotation effect</summary>
+
+```javascript
+{
+    useShadow: false,
+    offset: {
+        past: -100,
+        future: 100
+    },
+    opacity: {
+        past: 0.3,
+        future: 0.3
+    },
+    perspective: 1000,
+    transformOrigin: {
+        past: '50% 100%',
+        future: '50% 0%'
+    },
+    rotate: {
+        past: '1, 0, 0, -90deg',
+        future: '1, 0, 0, 90deg'
+    },
+    delay: {
+        past: 0,
+        future: 0
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'natural'
+}
+```
+</details>
+
+<details>
+<summary><strong>push</strong> - Push effect with 3D rotation</summary>
+
+```javascript
+{
+    useShadow: false,
+    offset: {
+        past: 0,
+        future: 100
+    },
+    opacity: {
+        past: 0,
+        future: 0
+    },
+    perspective: 1000,
+    transformOrigin: {
+        past: '50% 0%',
+        future: '50% 100%'
+    },
+    rotate: {
+        past: '1, 0, 0, -90deg',
+        future: '0, 0, 0, 0'
+    },
+    delay: {
+        past: 0,
+        future: 100
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'natural'
+}
+```
+</details>
+
+<details>
+<summary><strong>zoomOut</strong> - Zoom out effect</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.8,
+        future: 0.8
+    },
+    useShadow: false,
+    offset: {
+        past: 0,
+        future: 0
+    },
+    opacity: {
+        past: 1,
+        future: 0
+    },
+    delay: {
+        past: 0,
+        future: 700
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'natural'
+}
+```
+</details>
+
+<details>
+<summary><strong>fadeStack</strong> - Fade effect with stacking</summary>
+
+```javascript
+{
+    scale: {
+        past: 0.8,
+        future: 1
+    },
+    useShadow: false,
+    offset: {
+        past: 0,
+        future: 0
+    },
+    opacity: {
+        past: 0,
+        future: 1
+    },
+    shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
+    zIndex: 'inverted'
 }
 ```
 </details>
