@@ -1,4 +1,4 @@
-![slider-effects](https://user-images.githubusercontent.com/1706326/108238779-9027a280-7149-11eb-8c9c-03ad6065a949.gif)
+![slider-effects](https://github.com/user-attachments/assets/f7b1d6e0-a261-4d7e-bf64-940b281ac08b)
 
 Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#use-extensions) before using the `effects` option.
 
