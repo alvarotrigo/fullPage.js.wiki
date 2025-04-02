@@ -16,7 +16,7 @@ Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#
 | **effects**  <br><sub>type:[Boolean/String]</sub>| (default `false`). Enables or configures the effects extension. Possible values are `false`, `true`, or a preset name as string to use predefined effect settings. |
 | **effectsOptions:**  <br><sub>type: Object</sub>| (default: `{}`). Allows to configure the parameters for the effects when using `effects:true`. Available options detailed below. |
 
-## Available Presets
+## 20+ Available Presets
 
 Instead of configuring all options manually, you can use one of these predefined presets by passing its name as a string to the `effects` option. Click on each preset to see its detailed configuration:
 
