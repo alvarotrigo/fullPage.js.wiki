@@ -640,22 +640,22 @@ Instead of configuring all options manually, you can use one of these predefined
 <summary><strong>fadeStack</strong> - Fade effect with stacking</summary>
 
 ```javascript
-{
+fadeStack: {
     scale: {
-        past: 0.8,
-        future: 1
+        past: 1,
+        future: 0.8
     },
     useShadow: false,
-    offset: {
+    offset:  {
         past: 0,
         future: 0
     },
     opacity: {
-        past: 0,
-        future: 1
+        past: 1,
+        future: 0
     },
     shadow: '0 22px 100px 0 rgba(0, 0, 0, 0.7)',
-    zIndex: 'inverted'
+    zIndex: 'natural'
 }
 ```
 </details>
@@ -752,15 +752,15 @@ new fullpage('#fullpage', {
 You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/slider-effects.html)
 
 ### setOption(optionName, value)
-Sets a value for a given option. `optionName` can be any of of the options available in `dropEffectOptions`. (`color`, `speed` or `zIndex`).
+Sets a value for a given option. `optionName` can be any of of the options available in `effectsOptions`. (`color`, `speed` or `zIndex`).
 
 ```js
 // setting a new value for the delay.past option
-fullpage_api.dropEffect.setOption('options', {delay: {past: 200}});
+fullpage_api.effects.setOption('options', {delay: {past: 200}});
 
 
 // setting a new effect using a preset name
-fullpage_api.dropEffect.setOption('preset', 'vortex');
+fullpage_api.effects.setOption('preset', 'vortex');
 ```
 ---
 
