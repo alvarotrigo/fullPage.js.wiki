@@ -769,12 +769,12 @@ fullpage_api.effects.setOption('preset', 'vortex');
 Enables the drop effect. Useful if you need to enable it dynamically at a certain point in time.
 
 ```js
-fullpage_api.effecs.turnOn();
+fullpage_api.effects.turnOn();
 ```
 ---
 ### turnOff()
 Turns off the drop effect.
 ```javascript
 
-fullpage_api.effecs.turnOff();
+fullpage_api.effects.turnOff();
 ```
