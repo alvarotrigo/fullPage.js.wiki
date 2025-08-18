@@ -8,6 +8,7 @@ Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#
   - [Option Parameters Overview](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#options-parameters-overview)
 - [Disable on Mobile](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#disable-on-mobile)
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#methods)
+- [Incompatibilities](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#incompatibilities)
 
 # Effects Options Documentation
 
@@ -778,3 +779,12 @@ Turns off the drop effect.
 
 fullpage_api.effects.turnOff();
 ```
+
+## Incompatibilities
+
+- [Drag And Move extension](https://alvarotrigo.com/fullPage/extensions/drag-and-move.html)
+- [Parallax Backgrounds extension](https://alvarotrigo.com/fullPage/extensions/parallax.html)
+- [Offest Sections extension](https://alvarotrigo.com/fullPage/extensions/offset-sections.html)
+- `scrollBar:true` option
+- `autoScrolling: false` option
+- `css3: false` option
