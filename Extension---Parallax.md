@@ -7,6 +7,7 @@ Read [Use of Extensions](https://github.com/alvarotrigo/fullPage.js#use-extensio
 - [Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#options)
   - [Parallax Effect Options](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#parallax-effect-options)
 - [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#methods)
+- [Incompatibilities](https://github.com/alvarotrigo/fullPage.js/wiki/Extension---Parallax#incompatibilities)
 
 ## HTML
 In order to use the parallax effect within sections and slides a new element will have to be added with the class `fp-bg`. It should be an empty `div` placed as the first child of the section or slide. Like the following:
@@ -103,3 +104,9 @@ Turns off the parallax effect.
 ```javascript
 fullpage_api.parallax.destroy();
 ```
+
+## Incompatibilities
+
+- [Drag And Move extension](https://alvarotrigo.com/fullPage/extensions/drag-and-move.html) 
+- [Offset Sections extension](https://alvarotrigo.com/fullPage/extensions/offset-sections.html)
+- `fp-auto-height` class
