@@ -18,6 +18,9 @@ In order to use the parallax effect within sections and slides a new element wil
 
 This would be the element to which you'll have to apply the background instead of to the section or slides it belongs to.
 
+If you want to make non-image elements get the parallax effect, you can also add them inside the `fp-bg` element.
+For example, videos, text, canva, maps etc.
+
 For example:
 ```html
 <div id="fullpage">
