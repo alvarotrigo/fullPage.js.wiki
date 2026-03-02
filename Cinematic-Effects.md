@@ -1,0 +1,279 @@
+![cinematic-effects](https://github.com/user-attachments/assets/f7b1d6e0-a261-4d7e-bf64-940b281ac08b)
+
+Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#use-extensions) before using the `cinematic` option.
+
+- [Live demo](http://alvarotrigo.com/fullPage/extensions/cinematic.html)
+- [Loading Extension Files](#loading-extension-files)
+- [61+ Available Effects](#61-available-effects)
+- [Cinematic Options Parameters](#cinematic-options-parameters)
+- [Disable on Mobile](#disable-on-mobile)
+- [Methods](#methods)
+- [Incompatibilities](#incompatibilities)
+
+## Loading Extension Files
+
+The extension provides two ways to load the cinematic effects:
+
+### Option 1: All-in-one file (simplest)
+Include the single bundled file that contains the core engine and all 61+ effects:
+
+```html
+<script src="dist/fullpage.cinematic.min.js"></script>
+```
+
+### Option 2: Core + individual effects (lighter)
+If you only need one or a few effects, you can include the core file and only the specific effect(s) you need. This results in a smaller total file size.
+
+1. Include the core file (required):
+```html
+<script src="dist/fullpage.cinematic.core.min.js"></script>
+```
+
+2. Include only the effect(s) you need:
+```html
+<script src="dist/effects/zoom.js"></script>
+```
+
+You can include multiple effects if needed:
+```html
+<script src="dist/fullpage.cinematic.core.min.js"></script>
+<script src="dist/effects/zoom.js"></script>
+<script src="dist/effects/ripple.js"></script>
+<script src="dist/effects/glitch.js"></script>
+```
+
+This way you only load the code for the effects you actually use.
+
+# Cinematic Options Documentation
+
+| Option  | Description |
+| ------------- | ------------- |
+| **cinematic**  <br><sub>type: [Boolean/String]</sub>| (default `false`). Enables or configures the cinematic extension. Possible values are `false`, `true` (uses the default `zoom` effect), or an effect name as string to use a specific effect. |
+| **cinematicOptions:**  <br><sub>type: Object</sub>| (default: `{}`). Allows to configure the parameters for the cinematic transitions when using `cinematic: true`. Available options detailed below. |
+
+## 61+ Available Effects
+
+You can pass an effect name as a string to the `cinematic` option. All effects are WebGL shader-based transitions that run on the GPU for smooth 60fps animations.
+
+### Basic Effects
+
+- **`shockwave`** - Radial shockwave expanding from center
+- **`zoom`** - Barrel distortion zoom effect (Default)
+- **`ripple`** - Concentric ripple waves from center
+- **`glitch`** - Digital glitch artifact effect
+- **`vortex`** - Spinning vortex spiral distortion
+
+### Classic Effects
+
+- **`pixelate`** - Retro 8-bit pixelated blocks
+- **`chromatic`** - Chromatic aberration with color separation
+- **`squeeze`** - Elastic horizontal compression
+- **`fold`** - 3D perspective fold rotation
+- **`drain`** - Hypnotic spiral funnel effect
+- **`heat`** - Organic heat shimmer distortion
+- **`tunnel`** - Cylindrical tunnel portal effect
+- **`stretch`** - Elastic rubber band stretching
+- **`shatter`** - Voronoi-like shattering glass
+- **`curtainHorizontal`** - Horizontal fabric curtain pull
+- **`curtainVertical`** - Vertical fabric curtain pull
+
+### Advanced Effects
+
+- **`melt`** - Column-based dripping/melting effect
+- **`wave`** - Directional horizontal wave sweep
+- **`burn`** - Burn front with heat distortion and glow
+- **`kaleidoscope`** - Rotationally symmetric mandala pattern
+- **`displace`** - Perlin noise-based displacement
+- **`wavePixel`** - Pixelated wave transition
+
+### Geometric Effects
+
+- **`dots`** - Circular dots grid transition
+- **`dotsCircle`** - Circular arrangement of expanding dots
+- **`flyeye`** - Fly-eye lens distortion
+- **`morphX`** - Horizontal morph/warp
+- **`morphY`** - Vertical morph/warp
+- **`squares`** - Grid of squares transition
+- **`circleOpen`** - Circle opening/closing transition
+- **`pinwheel`** - Pinwheel rotation effect
+- **`radial`** - Radial gradient reveal
+- **`randomSquares`** - Random square grid tiles
+- **`windowBlinds`** - Venetian blind effect
+- **`skew`** - Skew transformation transition
+
+### Polygon Effects
+
+- **`polygonsFall`** - Falling polygon pieces
+- **`polygonsMorph`** - Morphing polygon shapes
+- **`polygonsWind`** - Wind-blown polygons
+
+### Page Curl Effects
+
+- **`pageCurlRight`** - Page curl from right side
+- **`pageCurlLeft`** - Page curl from left side
+- **`pageCurlTop`** - Page curl from top
+- **`pageCurlBottom`** - Page curl from bottom
+
+### 3D Effects
+
+- **`cube`** - 3D cube rotation
+- **`cubeX`** - 3D cube rotation on X-axis
+- **`cubeY`** - 3D cube rotation on Y-axis
+- **`doorway`** - Perspective doorway opening
+- **`coverflow`** - Album coverflow-style 3D flip
+
+### Special Effects
+
+- **`blur`** - Gaussian blur fade
+- **`presentation`** - Stereo/ViewMaster presentation flip
+- **`interferences`** - CRT interference wave pattern
+- **`heart`** - Heart-shaped reveal
+- **`page`** - Book page flip effect
+- **`perlinNoise`** - Perlin noise-based reveal
+- **`glob`** - Organic blob-like transition
+- **`waterDrop`** - Water droplet ripple effect
+- **`swirl`** - Swirling vortex motion
+- **`rotateScale`** - Rotate and scale transform
+- **`peelX`** - Horizontal peeling strips
+- **`peelY`** - Vertical peeling strips
+- **`magicBall`** - Crystal ball distortion effect
+- **`water`** - Underwater wave distortion
+- **`glass`** - Frosted glass blur transition
+
+### Summary Table
+
+| Name | Feel | Best for |
+|------|------|----------|
+| `shockwave` | Punchy / energetic | Hero sections, product launches |
+| `zoom` | Cinematic / immersive | Film, photography |
+| `ripple` | Fluid / natural | Nature, water themes |
+| `glitch` | Digital / cyberpunk | Tech, gaming, music |
+| `vortex` | Dynamic / spinning | Art, experimental |
+| `pixelate` | Retro / 8-bit | Gaming, tech brands |
+| `chromatic` | Cinematic / lens glitch | Film, music, editorial |
+| `squeeze` | Punchy / elastic | Portfolio, product |
+| `fold` | Elegant / 3D perspective | Publishing, luxury |
+| `drain` | Surreal / hypnotic | Art, experimental |
+| `heat` | Dreamy / organic | Travel, nature |
+| `tunnel` | Sci-fi / immersive | Tech, space, gaming |
+| `stretch` | Playful / rubbery | Creative, fun brands |
+| `shatter` | Dramatic / high-impact | Action, sports, bold |
+| `curtainHorizontal` | Theatrical / stage-like | Events, theatre |
+| `curtainVertical` | Theatrical / vertical | Events, presentations |
+| `melt` | Surreal / liquid | Art, horror, dark |
+| `wave` | Fluid / directional | Ocean, nature, calm |
+| `burn` | Intense / organic wipe | Drama, action, reveal |
+| `kaleidoscope` | Geometric / psychedelic | Music, festivals, art |
+| `blur` | Soft / dreamy | Photography, fashion |
+| `cube` | 3D / mechanical | Tech, architecture |
+| `coverflow` | Sleek / album-style | Music, galleries |
+| `pageCurlRight` | Editorial / bookish | Publishing, magazines |
+| `doorway` | 3D / dramatic | Real estate, tours |
+| `heart` | Fun / themed | Events, holidays |
+| `presentation` | Retro / ViewMaster | Portfolios, showcases |
+| `interferences` | Analog / CRT | Retro tech, vaporwave |
+| `magicBall` | Mystical / distorted | Fantasy, creative |
+| `skew` | Angular / dynamic | Modern, editorial |
+| `water` | Fluid / submerged | Ocean, nature, spa |
+| `glass` | Frosted / elegant | Luxury, minimalist |
+
+Example usage:
+```javascript
+new fullpage('#fullpage', {
+    cinematic: 'zoom'  // Using an effect name
+});
+
+// Or with custom options:
+new fullpage('#fullpage', {
+    cinematic: 'ripple',  // Effect name goes here
+    scrollingSpeed: 1000,  // Controls transition duration (cinematic effect uses this value)
+    cinematicOptions: {
+        animateContent: true
+    }
+});
+```
+
+## Cinematic Options Parameters
+
+| Option  | Description |
+| ------------- | ------------- |
+| **animateContent**  <br><sub>type: Boolean</sub>| (default: `false`). When set to `true`, the HTML content within sections will animate during the transition, complementing the background shader effect. |
+| **contentDistance**  <br><sub>type: Number</sub>| (default: `50`). The distance in pixels that content travels when animating in/out. Only applies when `animateContent: true`. |
+| **contentEasing**  <br><sub>type: String</sub>| (default: `'ease-out'`). The CSS easing function for content animations. Accepted values: `'ease-out'`, `'ease-in'`, `'ease'`, `'ease-in-out'`, `'linear'`. Only applies when `animateContent: true`. |
+| **contentDirection**  <br><sub>type: String</sub>| (default: `'auto'`). The direction of content animation. Accepted values: `'auto'` (follows scroll direction), `'vertical'` (always animates up/down), `'horizontal'` (always animates left/right), `'none'` (fade only, no movement). Only applies when `animateContent: true`. |
+
+The transition speed is controlled by fullPage.js's `scrollingSpeed` option (default: `700`ms).
+
+Here's a complete example object showing all possible parameters:
+
+```javascript
+new fullpage('#fullpage', {
+    cinematic: 'zoom',          // Any of the 61+ available effect names
+    cinematicOptions: {
+        animateContent: true,       // Animate content during transitions
+        contentDistance: 50,        // Pixels content travels when animating in/out
+        contentEasing: 'ease-out',  // CSS easing for content animations
+        contentDirection: 'auto'    // Direction of content animation: 'auto', 'vertical', 'horizontal', 'none'
+    }
+});
+```
+
+## Disable on mobile
+You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect.
+Use the [responsive options available in fullPage.js](https://alvarotrigo.com/fullPage/docs/#responsivewidth): `responsiveWidth` or `responsiveHeight`, where you define a threshold in pixels.
+
+```js
+new fullpage('#fullpage', {
+    cinematic: 'zoom',
+
+    // disabling fullpage and cinematic effects under 1000px width
+    responsiveWidth: 1000
+});
+```
+
+## Methods
+You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/cinematic.html).
+
+### setOption(optionName, value)
+Sets a value for a given option. `optionName` can be any of the options available in `cinematicOptions` (`animateContent`, `contentDistance`, `contentEasing`, or `contentDirection`).
+
+To change the transition speed, use fullPage.js's own method: `fullpage_api.setScrollingSpeed(value)`.
+
+To change the effect dynamically at runtime, use `setOption('bgEffect', effectName)`.
+
+```js
+// changing the effect dynamically at runtime
+fullpage_api.cinematic.setOption('bgEffect', 'ripple');
+
+// enabling content animation
+fullpage_api.cinematic.setOption('animateContent', true);
+
+// changing content animation options
+fullpage_api.cinematic.setOption('contentDistance', 75);
+fullpage_api.cinematic.setOption('contentEasing', 'ease-in-out');
+fullpage_api.cinematic.setOption('contentDirection', 'vertical');
+```
+---
+
+### turnOn()
+Enables the cinematic effect. Useful if you need to enable it dynamically at a certain point in time.
+
+```js
+fullpage_api.cinematic.turnOn();
+```
+---
+### destroy()
+Deactivates and cleans up the cinematic effect, freeing WebGL resources.
+```javascript
+fullpage_api.cinematic.destroy();
+```
+
+## Incompatibilities
+
+- [Drag And Move extension](https://alvarotrigo.com/fullPage/extensions/drag-and-move.html)
+- [Parallax Backgrounds extension](https://alvarotrigo.com/fullPage/extensions/parallax.html)
+- [Offset Sections extension](https://alvarotrigo.com/fullPage/extensions/offset-sections.html)
+- [Effects extension](https://alvarotrigo.com/fullPage/extensions/slider-effects.html)
+- `scrollBar:true` option
+- `autoScrolling: false` option
+- `css3: false` option
