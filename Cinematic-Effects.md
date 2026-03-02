@@ -1,4 +1,4 @@
-![cinematic-effects](https://github.com/user-attachments/assets/f7b1d6e0-a261-4d7e-bf64-940b281ac08b)
+![cinematic-effects](https://github.com/user-attachments/assets/20d6a57f-1b03-4b54-be76-bdae41c503b6)
 
 Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#use-extensions) before using the `cinematic` option.
 
