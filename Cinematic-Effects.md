@@ -1,4 +1,4 @@
-![cinematic-effects](https://github.com/user-attachments/assets/20d6a57f-1b03-4b54-be76-bdae41c503b6)
+![cinematic-effects](https://github.com/user-attachments/assets/f7b1d6e0-a261-4d7e-bf64-940b281ac08b)
 
 Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#use-extensions) before using the `cinematic` option.
 
@@ -277,3 +277,43 @@ fullpage_api.cinematic.destroy();
 - `scrollBar:true` option
 - `autoScrolling: false` option
 - `css3: false` option
+
+## External Images and CORS
+
+Because the cinematic extension renders images as WebGL textures, the browser's [CORS policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) applies. Images loaded from a different domain than your page must be served with the `Access-Control-Allow-Origin` header, otherwise the browser will block them and the effect will not work.
+
+**The safest option is to use images hosted on the same domain as your page** (e.g. your WordPress media library).
+
+If you need to use images from an external domain, that server must send the appropriate CORS header:
+
+```
+Access-Control-Allow-Origin: *
+```
+
+### How to enable CORS headers on common setups
+
+**nginx:**
+```nginx
+location ~* \.(jpg|jpeg|png|webp|gif)$ {
+    add_header Access-Control-Allow-Origin *;
+}
+```
+
+**Apache / .htaccess:**
+```apache
+<FilesMatch "\.(jpg|jpeg|png|webp|gif)$">
+    Header set Access-Control-Allow-Origin "*"
+</FilesMatch>
+```
+
+### Using a CDN
+
+Many modern image CDNs send CORS headers by default and work out of the box:
+- [Cloudinary](https://cloudinary.com)
+- [Bunny.net](https://bunny.net)
+- [Cloudflare Images](https://www.cloudflare.com/developer-platform/products/cloudflare-images/)
+- [imgix](https://imgix.com)
+
+### WordPress users
+
+Upload your images to the WordPress **Media Library** — they will be served from your own domain and require no CORS configuration.
