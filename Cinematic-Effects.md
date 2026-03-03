@@ -9,6 +9,7 @@ Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#
 - [Disable on Mobile](#disable-on-mobile)
 - [Methods](#methods)
 - [Incompatibilities](#incompatibilities)
+- [External Images and CORS](#external-images-and-cors)
 
 ## Loading Extension Files
 
