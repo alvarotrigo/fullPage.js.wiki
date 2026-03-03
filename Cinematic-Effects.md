@@ -4,10 +4,8 @@ Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/cinematic.html)
 - [Loading Extension Files](#loading-extension-files)
-- [Options Overview](#options-overview)
-- [61+ Available Effects](#61-available-effects)
-- [Cinematic Options Parameters](#cinematic-options-parameters)
-- [Disable on Mobile](#disable-on-mobile)
+- [Options](#options)
+- [Available Effects](#available-effects)
 - [Methods](#methods)
 - [Incompatibilities](#incompatibilities)
 - [External Images and CORS](#external-images-and-cors)
@@ -46,14 +44,65 @@ You can include multiple effects if needed:
 
 This way you only load the code for the effects you actually use.
 
-## Options Overview
+## Options
+
+### cinematic
 
 | Option  | Description |
 | ------------- | ------------- |
-| **cinematic**  <br><sub>type: [Boolean/String]</sub>| (default `false`). Enables or configures the cinematic extension. Possible values are `false`, `true` (uses the default `zoom` effect), or an effect name as string to use a specific effect. |
-| **cinematicOptions:**  <br><sub>type: Object</sub>| (default: `{}`). Allows to configure the parameters for the cinematic transitions when using `cinematic: true`. Available options detailed below. |
+| **cinematic**  <br><sub>type: [Boolean/String]</sub>| (default `false`). Enables or configures the cinematic extension. Possible values are `false`, `true` (uses the default `zoom` effect), or an effect name as string to use a specific effect. See [Available Effects](#available-effects) for the full list. |
 
-## 61+ Available Effects
+```javascript
+new fullpage('#fullpage', {
+    cinematic: 'zoom'
+});
+```
+
+### cinematicOptions
+
+| Option  | Description |
+| ------------- | ------------- |
+| **cinematicOptions**  <br><sub>type: Object</sub>| (default: `{}`). Configures the parameters for cinematic transitions. Available sub-options: |
+
+| Parameter | Description |
+| ------------- | ------------- |
+| **animateContent**  <br><sub>type: Boolean</sub>| (default: `false`). When set to `true`, the HTML content within sections will animate during the transition, complementing the background shader effect. |
+| **contentDistance**  <br><sub>type: Number</sub>| (default: `50`). The distance in pixels that content travels when animating in/out. Only applies when `animateContent: true`. |
+| **contentEasing**  <br><sub>type: String</sub>| (default: `'ease-out'`). The CSS easing function for content animations. Accepted values: `'ease-out'`, `'ease-in'`, `'ease'`, `'ease-in-out'`, `'linear'`. Only applies when `animateContent: true`. |
+| **contentDirection**  <br><sub>type: String</sub>| (default: `'auto'`). The direction of content animation. Accepted values: `'auto'` (follows scroll direction), `'vertical'` (always animates up/down), `'horizontal'` (always animates left/right), `'none'` (fade only, no movement). Only applies when `animateContent: true`. |
+
+The transition speed is controlled by fullPage.js's `scrollingSpeed` option (default: `700`ms).
+
+Complete example with all options:
+
+```javascript
+new fullpage('#fullpage', {
+    cinematic: 'zoom',              // Any of the 61+ available effect names
+    scrollingSpeed: 1000,           // Controls transition duration
+    cinematicOptions: {
+        animateContent: true,       // Animate content during transitions
+        contentDistance: 50,        // Pixels content travels when animating in/out
+        contentEasing: 'ease-out',  // CSS easing for content animations
+        contentDirection: 'auto'    // 'auto', 'vertical', 'horizontal', 'none'
+    }
+});
+```
+
+### Disable on mobile
+
+You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect.
+Use the [responsive options available in fullPage.js](https://alvarotrigo.com/fullPage/docs/#responsivewidth): `responsiveWidth` or `responsiveHeight`, where you define a threshold in pixels.
+
+```js
+new fullpage('#fullpage', {
+    cinematic: 'zoom',
+
+    // disabling fullpage and cinematic effects under 1000px width
+    responsiveWidth: 1000
+});
+```
+
+## Available Effects
 
 You can pass an effect name as a string to the `cinematic` option. All effects are WebGL shader-based transitions that run on the GPU for smooth 60fps animations.
 
@@ -178,60 +227,6 @@ You can pass an effect name as a string to the `cinematic` option. All effects a
 | `skew` | Angular / dynamic | Modern, editorial |
 | `water` | Fluid / submerged | Ocean, nature, spa |
 | `glass` | Frosted / elegant | Luxury, minimalist |
-
-Example usage:
-```javascript
-new fullpage('#fullpage', {
-    cinematic: 'zoom'  // Using an effect name
-});
-
-// Or with custom options:
-new fullpage('#fullpage', {
-    cinematic: 'ripple',  // Effect name goes here
-    scrollingSpeed: 1000,  // Controls transition duration (cinematic effect uses this value)
-    cinematicOptions: {
-        animateContent: true
-    }
-});
-```
-
-## Cinematic Options Parameters
-
-| Option  | Description |
-| ------------- | ------------- |
-| **animateContent**  <br><sub>type: Boolean</sub>| (default: `false`). When set to `true`, the HTML content within sections will animate during the transition, complementing the background shader effect. |
-| **contentDistance**  <br><sub>type: Number</sub>| (default: `50`). The distance in pixels that content travels when animating in/out. Only applies when `animateContent: true`. |
-| **contentEasing**  <br><sub>type: String</sub>| (default: `'ease-out'`). The CSS easing function for content animations. Accepted values: `'ease-out'`, `'ease-in'`, `'ease'`, `'ease-in-out'`, `'linear'`. Only applies when `animateContent: true`. |
-| **contentDirection**  <br><sub>type: String</sub>| (default: `'auto'`). The direction of content animation. Accepted values: `'auto'` (follows scroll direction), `'vertical'` (always animates up/down), `'horizontal'` (always animates left/right), `'none'` (fade only, no movement). Only applies when `animateContent: true`. |
-
-The transition speed is controlled by fullPage.js's `scrollingSpeed` option (default: `700`ms).
-
-Here's a complete example object showing all possible parameters:
-
-```javascript
-new fullpage('#fullpage', {
-    cinematic: 'zoom',          // Any of the 61+ available effect names
-    cinematicOptions: {
-        animateContent: true,       // Animate content during transitions
-        contentDistance: 50,        // Pixels content travels when animating in/out
-        contentEasing: 'ease-out',  // CSS easing for content animations
-        contentDirection: 'auto'    // Direction of content animation: 'auto', 'vertical', 'horizontal', 'none'
-    }
-});
-```
-
-## Disable on mobile
-You can disable the effect based on the screen dimensions in the same way that you can disable fullPage.js snap effect.
-Use the [responsive options available in fullPage.js](https://alvarotrigo.com/fullPage/docs/#responsivewidth): `responsiveWidth` or `responsiveHeight`, where you define a threshold in pixels.
-
-```js
-new fullpage('#fullpage', {
-    cinematic: 'zoom',
-
-    // disabling fullpage and cinematic effects under 1000px width
-    responsiveWidth: 1000
-});
-```
 
 ## Methods
 You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/cinematic.html).
