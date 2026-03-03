@@ -4,6 +4,7 @@ Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/cinematic.html)
 - [Loading Extension Files](#loading-extension-files)
+- [Options Overview](#options-overview)
 - [61+ Available Effects](#61-available-effects)
 - [Cinematic Options Parameters](#cinematic-options-parameters)
 - [Disable on Mobile](#disable-on-mobile)
@@ -45,7 +46,7 @@ You can include multiple effects if needed:
 
 This way you only load the code for the effects you actually use.
 
-# Cinematic Options Documentation
+## Options Overview
 
 | Option  | Description |
 | ------------- | ------------- |
