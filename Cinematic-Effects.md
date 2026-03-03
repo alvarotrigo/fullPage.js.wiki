@@ -4,6 +4,7 @@ Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/cinematic.html)
 - [Loading Extension Files](#loading-extension-files)
+- [React & Vue wrappers](#react--vue-wrappers)
 - [Options](#options)
 - [Available Effects](#available-effects)
 - [Methods](#methods)
@@ -43,6 +44,37 @@ You can include multiple effects if needed:
 ```
 
 This way you only load the code for the effects you actually use.
+
+## React & Vue wrappers
+
+### React / react-fullpage
+
+The cinematic extension is fully compatible with [react-fullpage](https://github.com/alvarotrigo/react-fullpage). Load the files via the `pluginWrapper` prop and pass `cinematic`, `cinematicOptions`, and `cinematicKey` as regular props, the same as any other fullPage.js option.
+
+```jsx
+const pluginWrapper = () => {
+  require('./path/to/fullpage.cinematic.min');
+
+  // Or, when using core + individual effects (order matters: core must come first):
+  // require('./path/to/fullpage.cinematic.core.min');
+  // require('./path/to/effects/zoom');
+};
+
+<ReactFullpage
+  pluginWrapper={pluginWrapper}
+  licenseKey={'YOUR_LICENSE_KEY'}
+  cinematicKey={'YOUR_CINEMATIC_KEY'}
+  cinematic={'zoom'}
+  scrollingSpeed={1000}
+  render={...}
+/>
+```
+
+### Vue / vue-fullpage.js
+
+The cinematic extension is fully compatible with [vue-fullpage.js](https://github.com/alvarotrigo/vue-fullpage.js) and is loaded the same way as any other fullPage.js extension: import the file(s) before importing `VueFullPage`, and pass options via the `options` object.
+
+When using core + individual effects, import the core file first — effects register themselves on the core, so order matters.
 
 ## Options
 
