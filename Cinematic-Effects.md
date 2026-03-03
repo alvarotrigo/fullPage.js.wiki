@@ -66,7 +66,7 @@ new fullpage('#fullpage', {
 
 | Parameter | Description |
 | ------------- | ------------- |
-| **animateContent**  <br><sub>type: Boolean</sub>| (default: `false`). When set to `true`, the HTML content within sections will animate during the transition, complementing the background shader effect. |
+| **animateContent**  <br><sub>type: Boolean</sub>| (default: `true`). When set to `true`, the HTML content within sections will animate during the transition, complementing the background shader effect. |
 | **contentDistance**  <br><sub>type: Number</sub>| (default: `50`). The distance in pixels that content travels when animating in/out. Only applies when `animateContent: true`. |
 | **contentEasing**  <br><sub>type: String</sub>| (default: `'ease-out'`). The CSS easing function for content animations. Accepted values: `'ease-out'`, `'ease-in'`, `'ease'`, `'ease-in-out'`, `'linear'`. Only applies when `animateContent: true`. |
 | **contentDirection**  <br><sub>type: String</sub>| (default: `'auto'`). The direction of content animation. Accepted values: `'auto'` (follows scroll direction), `'vertical'` (always animates up/down), `'horizontal'` (always animates left/right), `'none'` (fade only, no movement). Only applies when `animateContent: true`. |
@@ -232,15 +232,15 @@ You can pass an effect name as a string to the `cinematic` option. All effects a
 You can see them in action [in the demo page](http://alvarotrigo.com/fullPage/extensions/cinematic.html).
 
 ### setOption(optionName, value)
-Sets a value for a given option. `optionName` can be any of the options available in `cinematicOptions` (`animateContent`, `contentDistance`, `contentEasing`, or `contentDirection`).
+Sets a value for a given option. `optionName` can be `effect` or any of the options available in `cinematicOptions` (`animateContent`, `contentDistance`, `contentEasing`, or `contentDirection`).
 
 To change the transition speed, use fullPage.js's own method: `fullpage_api.setScrollingSpeed(value)`.
 
-To change the effect dynamically at runtime, use `setOption('bgEffect', effectName)`.
+To change the effect dynamically at runtime, use `setOption('effect', effectName)`.
 
 ```js
 // changing the effect dynamically at runtime
-fullpage_api.cinematic.setOption('bgEffect', 'ripple');
+fullpage_api.cinematic.setOption('effect', 'ripple');
 
 // enabling content animation
 fullpage_api.cinematic.setOption('animateContent', true);
