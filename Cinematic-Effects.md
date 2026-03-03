@@ -242,8 +242,8 @@ To change the effect dynamically at runtime, use `setOption('effect', effectName
 // changing the effect dynamically at runtime
 fullpage_api.cinematic.setOption('effect', 'ripple');
 
-// enabling content animation
-fullpage_api.cinematic.setOption('animateContent', true);
+// disabling content animation
+fullpage_api.cinematic.setOption('animateContent', false);
 
 // changing content animation options
 fullpage_api.cinematic.setOption('contentDistance', 75);
