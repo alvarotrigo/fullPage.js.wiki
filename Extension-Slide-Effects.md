@@ -3,12 +3,12 @@
 Read the [use of fullPage.js Extensions](https://alvarotrigo.com/fullPage/docs/#use-extensions) before using the `effects` option.
 
 - [Live demo](http://alvarotrigo.com/fullPage/extensions/slider-effects.html)
-- [20+ Available Presets](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#20-available-presets)
-- [Effect Options Parameters](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#effects-options-parameters)
-  - [Option Parameters Overview](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#options-parameters-overview)
-- [Disable on Mobile](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#disable-on-mobile)
-- [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#methods)
-- [Incompatibilities](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-%22Effects%22#incompatibilities)
+- [20+ Available Presets](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Slide-Effects#20-available-presets)
+- [Effect Options Parameters](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Slide-Effects#effects-options-parameters)
+  - [Option Parameters Overview](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Slide-Effects#options-parameters-overview)
+- [Disable on Mobile](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Slide-Effects#disable-on-mobile)
+- [Methods](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Slide-Effects#methods)
+- [Incompatibilities](https://github.com/alvarotrigo/fullPage.js/wiki/Extension-Slide-Effects#incompatibilities)
 
 # Effects Options Documentation
 
