@@ -102,6 +102,7 @@ new fullpage('#fullpage', {
 | **contentDistance**  <br><sub>type: Number</sub>| (default: `50`). The distance in pixels that content travels when animating in/out. Only applies when `animateContent: true`. |
 | **contentEasing**  <br><sub>type: String</sub>| (default: `'ease-out'`). The CSS easing function for content animations. Accepted values: `'ease-out'`, `'ease-in'`, `'ease'`, `'ease-in-out'`, `'linear'`. Only applies when `animateContent: true`. |
 | **contentDirection**  <br><sub>type: String</sub>| (default: `'auto'`). The direction of content animation. Accepted values: `'auto'` (follows scroll direction), `'vertical'` (always animates up/down), `'horizontal'` (always animates left/right), `'none'` (fade only, no movement). Only applies when `animateContent: true`. |
+| **backgroundSelector**  <br><sub>type: String</sub>| (default: `null`). CSS selector of the element whose background should be used for the effect. Defaults to your `sectionSelector` — set this when the background lives on a child element (e.g. `.fp-bg`) instead of the section itself. |
 
 The transition speed is controlled by fullPage.js's `scrollingSpeed` option (default: `700`ms).
 
@@ -115,10 +116,33 @@ new fullpage('#fullpage', {
         animateContent: true,       // Animate content during transitions
         contentDistance: 50,        // Pixels content travels when animating in/out
         contentEasing: 'ease-out',  // CSS easing for content animations
-        contentDirection: 'auto'    // 'auto', 'vertical', 'horizontal', 'none'
+        contentDirection: 'auto',   // 'auto', 'vertical', 'horizontal', 'none'
+        backgroundSelector: null    // e.g. '.fp-bg' to read backgrounds from a child element
     }
 });
 ```
+
+### Using a custom background element
+
+By default the background is read from the section/slide itself. If you paint the background on a child element (e.g. `.fp-bg`), point `backgroundSelector` at it:
+
+```html
+<div class="section">
+    <div class="fp-bg" style="background-image: url('img/1.jpg');"></div>
+    <div class="content">...</div>
+</div>
+```
+
+```javascript
+new fullpage('#fullpage', {
+    cinematic: 'zoom',
+    cinematicOptions: {
+        backgroundSelector: '.fp-bg'
+    }
+});
+```
+
+When resolving the background element for a section, the extension checks the section itself first, then searches its descendants (ignoring matches that belong to nested slides). If the matched child has no readable background, the section/slide is used as a fallback.
 
 ### Disable on mobile
 
